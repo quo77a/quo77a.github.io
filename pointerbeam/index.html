@@ -1,27 +1,131 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PointerBeam is a laser pointer and on-screen drawing tool for Mac.">
-    <title>PointerBeam — The Quokka Company</title>
-    <link rel="stylesheet" href="../assets/style.css">
-  </head>
-  <body>
-    <div class="shell">
-      <header>
-        <a class="brand" href="../">The Quokka Company</a>
-        <nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
-      </header>
-      <main>
-        <div class="eyebrow">PointerBeam</div>
-        <h1>A laser pointer for your Mac screen.</h1>
-        <p class="lead">PointerBeam follows your cursor on every display. With the laser on, hold ⌘ and move the cursor to draw over any app. ⌥ undoes the last line and ⌘⌥ clears everything.</p>
-        <p lang="ko">맥 화면용 레이저 포인터입니다. 레이저를 켜고 ⌘를 누른 채 커서를 움직이면 어떤 앱 위에든 그려집니다. ⌥로 마지막 선을 지우고, ⌘⌥로 전부 지웁니다.</p>
-        <p>Download PointerBeam or buy a license at <a href="https://mac.thequokkacompany.com/pointerbeam">mac.thequokkacompany.com/pointerbeam</a>. It is also on the Mac App Store.</p>
-        <div class="actions"><a class="button" href="support/">Get support</a><a class="button secondary" href="privacy/">Privacy policy</a></div>
-      </main>
-      <footer>© 2026 The Quokka Company</footer>
-    </div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PointerBeam for Mac: Laser Pointer &amp; Screen Drawing Guide</title>
+  <meta name="description" content="Fix invisible mouse cursors on Zoom screen sharing. PointerBeam adds a smooth laser pointer and live on-screen drawing to any Mac app. 14-day free trial, macOS 14.6+.">
+  <link rel="canonical" href="https://quo77a.github.io/pointerbeam/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PointerBeam for Mac: Laser Pointer &amp; Screen Drawing Guide">
+  <meta property="og:description" content="Track your cursor with a bright laser overlay and hold Command to draw over slides or apps. Works on macOS 14.6+ with zero Accessibility permission.">
+  <meta property="og:url" content="https://quo77a.github.io/pointerbeam/">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why is my mouse cursor hidden during Zoom screen sharing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sharing a single application window in Zoom can hide or shrink the cursor on viewers' screens. Switch to sharing your Entire Screen and turn on PointerBeam so the laser highlight and drawings appear clearly over any slide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the main shortcuts for PointerBeam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "With the laser on, hold Command and move the cursor to draw directly over any app. Press Option to undo the last stroke, or Command-Option to clear all drawings."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which macOS versions does PointerBeam support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PointerBeam supports macOS 14.6 or later and does not request Accessibility or Input Monitoring permission."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between the direct download and Mac App Store editions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The direct-download edition includes a 14-day free trial and Smart Highlight mode. The Mac App Store edition is sold separately, and a direct web license key does not unlock the Mac App Store app."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="../">The Quokka Company</a>
+      <nav>
+        <a href="#zoom-fix">Zoom Guide</a>
+        <a href="#korean">한국어 안내</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+      </nav>
+    </header>
+    <main>
+      <div class="eyebrow">Mac App Guide · Direct Download &amp; Mac App Store</div>
+      <h1>PointerBeam: laser pointer &amp; live screen drawing for Mac.</h1>
+      <p class="lead">Keep your audience following the exact number or button you are talking about. PointerBeam tracks your cursor on every display and lets you hold <strong>⌘ Command</strong> to circle, underline, and draw arrows over any app.</p>
+
+      <div class="actions">
+        <a class="button" href="https://mac.thequokkacompany.com/pointerbeam?ct=ghp-pointerbeam-1226">Download 14-day Free Trial</a>
+        <a class="button secondary" href="https://mac.thequokkacompany.com/ko/pointerbeam?ct=ghp-pointerbeam-1226">한국어 공식 페이지</a>
+        <a class="button secondary" href="https://apps.apple.com/app/apple-store/id6754533948?pt=125030371&amp;ct=ghp-pointerbeam-1226&amp;mt=12">Mac App Store</a>
+      </div>
+
+      <div class="notice">
+        <strong>Direct web store year-end offer (through Dec 31, KST):</strong> Use code <strong>HOLIDAY20</strong> at checkout on <strong>mac.thequokkacompany.com</strong> for 20% off a direct one-time license (no subscription, up to 3 Macs). Check live pricing directly on the checkout page. Note: this code applies only to the direct web store edition, and direct license keys do not unlock the Mac App Store app.
+      </div>
+
+      <h2 id="demo">Watch the 30-second demo (EN / KO)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0 24px">
+        <figure style="margin:0;padding:12px;border:1px solid rgba(15,23,42,0.12);border-radius:14px;background:#fff">
+          <video controls preload="metadata" playsinline style="width:100%;aspect-ratio:16/9;border-radius:10px;background:#0f172a;display:block">
+            <source src="./ads/pointerbeam-ad-30s-en-16x9.mp4" type="video/mp4">
+          </video>
+          <figcaption style="margin-top:8px;font-size:0.9rem;font-weight:600;text-align:center">English Demo (30s · 16:9)</figcaption>
+        </figure>
+        <figure style="margin:0;padding:12px;border:1px solid rgba(15,23,42,0.12);border-radius:14px;background:#fff">
+          <video controls preload="metadata" playsinline style="width:100%;aspect-ratio:16/9;border-radius:10px;background:#0f172a;display:block">
+            <source src="./ads/pointerbeam-ad-30s-ko-16x9.mp4" type="video/mp4">
+          </video>
+          <figcaption style="margin-top:8px;font-size:0.9rem;font-weight:600;text-align:center">한국어 데모 (30s · 16:9)</figcaption>
+        </figure>
+      </div>
+
+      <h2 id="zoom-fix">Fixing hidden mouse cursors on Zoom</h2>
+      <ol>
+        <li>Share your <strong>Entire Screen</strong> (or Desktop) in Zoom instead of a single slide window.</li>
+        <li>Turn on PointerBeam from the menu bar or your configured shortcut so a bright laser follows your cursor.</li>
+        <li>Hold <strong>⌘ Command</strong> while moving the mouse to draw circles, underlines, or arrows directly on slides.</li>
+        <li>Press <strong>⌥ Option</strong> to undo the last stroke, or <strong>⌘⌥</strong> to clear all drawings.</li>
+      </ol>
+
+      <h2>Key details</h2>
+      <ul>
+        <li><strong>Smart Highlight (direct edition):</strong> Available exclusively in the direct web download edition.</li>
+        <li><strong>Privacy first:</strong> Does not request Accessibility or Input Monitoring permission and collects no personal data.</li>
+        <li><strong>System support:</strong> macOS 14.6 or later. Direct edition includes a 14-day free trial and 14-day refund policy.</li>
+      </ul>
+
+      <h2 id="korean">한국어 핵심 요약</h2>
+      <ul>
+        <li><strong>Zoom 발표 시 커서 안 보임 해결:</strong> PPT 창 하나만 공유하지 말고 <strong>화면 전체 공유</strong>로 전환한 뒤 PointerBeam을 켜면 상대 화면에도 밝은 레이저가 선명하게 보입니다.</li>
+        <li><strong>바로 그리기 &amp; 지우기:</strong> 레이저를 켠 채 <strong>⌘ Command</strong>를 누르고 움직이면 어떤 앱 위에든 동그라미·밑줄·화살표가 그려집니다. <strong>⌥</strong>는 마지막 선 취소, <strong>⌘⌥</strong>는 전체 지우기입니다.</li>
+        <li><strong>직판판 vs Mac App Store판:</strong> 스마트 하이라이트는 웹 직접 다운로드판 전용이며, 직접 구매 라이선스 키는 Mac App Store 앱을 잠금 해제하지 않습니다.</li>
+        <li><strong>권한 요청 최소화:</strong> 손쉬운 사용·입력 모니터링 권한을 요구하지 않으며 개인정보를 수집하지 않습니다(macOS 14.6 이상, 직판판 14일 무료 체험 · 1회 구매, 연말 12월 31일까지 웹 결제 창 코드 <strong>HOLIDAY20</strong> 적용 시 20% 할인, 정확한 금액은 결제 페이지 확인).</li>
+      </ul>
+
+      <h2>Support &amp; Links</h2>
+      <ul>
+        <li>Official page (EN): <a href="https://mac.thequokkacompany.com/pointerbeam?ct=ghp-pointerbeam-1226">mac.thequokkacompany.com/pointerbeam</a></li>
+        <li>Official page (KO): <a href="https://mac.thequokkacompany.com/ko/pointerbeam?ct=ghp-pointerbeam-1226">mac.thequokkacompany.com/ko/pointerbeam</a></li>
+        <li>Support: <a href="support/">PointerBeam Support</a></li>
+        <li>Privacy policy: <a href="privacy/">PointerBeam Privacy Policy</a></li>
+      </ul>
+    </main>
+    <footer>© 2026 The Quokka Company · <a href="../">All apps</a></footer>
+  </div>
+</body>
 </html>

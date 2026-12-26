@@ -7,3 +7,4 @@ Sitemap: https://quo77a.github.io/linkerlinker/sitemap.xml
 Sitemap: https://quo77a.github.io/quokkamemo/sitemap.xml
 Sitemap: https://quo77a.github.io/copyback/sitemap.xml
 Sitemap: https://quo77a.github.io/lookline/sitemap.xml
+Sitemap: https://quo77a.github.io/pointerbeam/sitemap.xml
