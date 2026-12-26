@@ -304,10 +304,46 @@
       </div>
     </main>
 
+    <section class="faq" style="margin-top:24px" aria-label="강철판 쌤 5일 완성 3초 두문자 챌린지">
+      <h2>강철판 쌤 · 5일 완성 3초 두문자 챌린지</h2>
+      <div class="funnel-grid" style="margin-top:12px">
+        <article class="funnel-card">
+          <div class="eyebrow" style="margin-bottom:6px">Day 1 · 공기업 기계직</div>
+          <h3 style="margin:0 0 6px;font-size:1rem">응력 크기 순서</h3>
+          <p style="margin:0 0 10px"><strong style="color:#fde047">극·항·탄·허·사</strong> (극한 &gt; 항복 &gt; 탄성 &gt; 허용 &gt; 사용)</p>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="jumpToCard('public-mech','pm-01')">카드 바로 열기</button>
+        </article>
+        <article class="funnel-card">
+          <div class="eyebrow" style="margin-bottom:6px">Day 2 · 산업안전기사</div>
+          <h3 style="margin:0 0 6px;font-size:1rem">하인리히 vs 버드 비율</h3>
+          <p style="margin:0 0 10px"><strong style="color:#fde047">1:29:300</strong> / <strong style="color:#60a5fa">1:10:30:600</strong> (물적 손실 30 추가)</p>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="jumpToCard('industrial-safety','is-01')">카드 바로 열기</button>
+        </article>
+        <article class="funnel-card">
+          <div class="eyebrow" style="margin-bottom:6px">Day 3 · 공기업 기계직</div>
+          <h3 style="margin:0 0 6px;font-size:1rem">금속 결정격자 원자 수·충진율</h3>
+          <p style="margin:0 0 10px"><strong style="color:#fde047">F4-74 · B2-68 · H2-74</strong> (면심만 4개)</p>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="jumpToCard('public-mech','pm-03')">카드 바로 열기</button>
+        </article>
+        <article class="funnel-card">
+          <div class="eyebrow" style="margin-bottom:6px">Day 4 · 공기업 기계직</div>
+          <h3 style="margin:0 0 6px;font-size:1rem">Fe-C 상태도 3대 불변반응</h3>
+          <p style="margin:0 0 10px"><strong style="color:#fde047">포천사(1495) · 공천일사(1147) · 석칠이칠(727)</strong></p>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="jumpToCard('public-mech','pm-04')">카드 바로 열기</button>
+        </article>
+        <article class="funnel-card">
+          <div class="eyebrow" style="margin-bottom:6px">Day 5 · 서류 · 생기부</div>
+          <h3 style="margin:0 0 6px;font-size:1rem">2026 바이트 초과 방지 공식</h3>
+          <p style="margin:0 0 10px"><strong style="color:#34d399">한글 3B · 영문/숫자/엔터 1B</strong> (500자 = 1,500B)</p>
+          <a class="btn btn-primary btn-sm" href="https://tools.thequokkacompany.com/neis-byte?ct=ghp-quokkamemo-d5">무료 계산기 체크</a>
+        </article>
+      </div>
+    </section>
+
     <section class="funnel-grid">
       <article class="funnel-card">
         <h2>서류·생기부 글자수 바이트 체크</h2>
-        <p>공기업 입사지원서나 학교생활기록부 제출 전 한글·줄바꿈 바이트 초과 실수를 브라우저에서 바로 점검하세요.</p>
+        <p>공기업 입사지원서나 학교생활기록부 제출 전 한글(3B)·영문·숫자·엔터(1B) 바이트 초과 실수를 브라우저에서 바로 점검하세요.</p>
         <div class="actions" style="margin-top:0">
           <a class="btn btn-primary btn-sm" href="https://tools.thequokkacompany.com/byte-counter?ct=ghp-quokkamemo-1226">바이트 계산기 열기</a>
           <a class="btn btn-ghost btn-sm" href="https://tools.thequokkacompany.com/neis-byte?ct=ghp-quokkamemo-1226">생기부 전용</a>
@@ -613,6 +649,18 @@
       renderQuiz();
     };
     $("btn-clear-wrong").onclick = () => { setWrong([]); renderWrong(); };
+
+    window.jumpToCard = (examId, cardId) => {
+      const ei = DATA.exams.findIndex(e => e.id === examId);
+      if (ei < 0) return;
+      examIdx = ei;
+      const ci = (DATA.exams[ei].cards || []).findIndex(c => c.id === cardId);
+      cardIdx = ci >= 0 ? ci : 0;
+      mode = "flash";
+      renderExamTabs();
+      renderCurrentMode();
+      $("board").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
 
     async function boot() {
       try {
