@@ -1,0 +1,29 @@
+1
+00:00:00,250 --> 00:00:04,990
+Ever copied a link,
+then overwrote it a second later?
+
+2
+00:00:05,150 --> 00:00:08,856
+Copyback keeps everything you copy
+safely on your Mac.
+
+3
+00:00:09,800 --> 00:00:14,943
+Press ⌃⌥V in any app,
+type to search, and hit Return.
+
+4
+00:00:15,950 --> 00:00:20,806
+Pin go-to links & commands
+with Command-P.
+
+5
+00:00:20,966 --> 00:00:26,414
+No Accessibility, Input Monitoring,
+or Screen Recording needed.
+
+6
+00:00:26,574 --> 00:00:31,688
+14-day free trial! Use code
+HOLIDAY20 for 20% off (thru Dec 31)
