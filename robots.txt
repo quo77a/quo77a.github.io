@@ -5,3 +5,5 @@ Sitemap: https://quo77a.github.io/onoff-calendar/sitemap.xml
 Sitemap: https://quo77a.github.io/cutout-closet/sitemap.xml
 Sitemap: https://quo77a.github.io/linkerlinker/sitemap.xml
 Sitemap: https://quo77a.github.io/quokkamemo/sitemap.xml
+Sitemap: https://quo77a.github.io/copyback/sitemap.xml
+Sitemap: https://quo77a.github.io/lookline/sitemap.xml
