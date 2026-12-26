@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강철판 쌤의 3초 암기 & 실전 퀴즈 | 쿼카암기 (QuokkaMemo)</title>
+  <meta name="description" content="고졸 공기업 기계직, 산업안전기사 필기, 정보처리기사 필기 핵심 50카드와 자체 창작 50문항을 브라우저에서 바로 뒤집고 10초 퀴즈로 푸는 무료 학습 허브입니다.">
+  <link rel="canonical" href="https://quo77a.github.io/quokkamemo/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="강철판 쌤의 공기업 · 자격증 3초 암기 & 실전 퀴즈">
+  <meta property="og:description" content="눈으로만 보면 시험장에서 또 틀립니다. 3초 두문자 플래시카드, 10초 타이머 퀴즈, 자동 오답 노트까지 무료로 체험하세요.">
+  <meta property="og:url" content="https://quo77a.github.io/quokkamemo/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "여기 있는 문제와 카드는 기출 원문을 복사한 건가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아닙니다. 공개된 핵심 공식·개념·법령 수치만 선별해 모든 두문자 연상표와 4지선다 문제, 해설을 100% 자체 창작했습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "어떤 시험 과목을 바로 학습할 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "산업안전기사 필기 20카드·20문항, 고졸 공기업 기계직 20카드·20문항, 정보처리기사 필기 10카드·10문항 등 총 50카드와 50문항을 제공합니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "틀린 문제만 다시 모아볼 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 퀴즈에서 틀린 문제는 브라우저 내부 저장소에 자동 기록되어 오답 노트 탭에서 언제든 다시 풀 수 있으며, 서버로 개인정보를 전송하지 않습니다."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0f261c;
+      --bg-soft: #163628;
+      --card: #1b402f;
+      --card-deep: #0b1d15;
+      --line: rgba(250, 204, 21, 0.25);
+      --line-soft: rgba(255, 255, 255, 0.14);
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --chalk: #facc15;
+      --chalk-soft: #fef08a;
+      --red: #ff6b6b;
+      --green: #34d399;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 50% 0%, #1e4b36 0%, var(--bg) 52%, #0a1b13 100%);
+      color: var(--ink);
+      font-family: "Apple SD Gothic Neo", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    a { color: var(--chalk-soft); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 18px 16px 56px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 8px 0 18px; border-bottom: 1px solid var(--line-soft);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; color: var(--ink); letter-spacing: -0.02em; }
+    .brand-badge {
+      background: var(--chalk); color: #111827; font-size: 0.78rem; font-weight: 900;
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .nav-links { display: flex; gap: 14px; font-size: 0.88rem; color: var(--muted); }
+    .hero { padding: 24px 0 16px; }
+    .eyebrow {
+      display: inline-block; background: rgba(250, 204, 21, 0.14); border: 1px solid var(--line);
+      color: var(--chalk); font-size: 0.82rem; font-weight: 800; padding: 5px 12px; border-radius: 999px;
+    }
+    h1 {
+      font-size: clamp(1.65rem, 5vw, 2.35rem); line-height: 1.2; margin: 12px 0 10px;
+      letter-spacing: -0.03em; font-weight: 900;
+    }
+    h1 span { color: var(--chalk); }
+    .lead { margin: 0; color: var(--muted); font-size: 0.98rem; max-width: 640px; }
+
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0;
+    }
+    .stat {
+      background: rgba(11, 29, 21, 0.78); border: 1px solid var(--line-soft);
+      border-radius: 14px; padding: 12px 14px; text-align: center;
+    }
+    .stat strong { display: block; font-size: 1.25rem; color: var(--chalk); font-weight: 900; }
+    .stat small { color: var(--muted); font-size: 0.78rem; }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+    .tab-btn {
+      flex: 1 1 auto; min-width: 112px; cursor: pointer;
+      background: rgba(11, 29, 21, 0.72); color: var(--muted);
+      border: 1px solid var(--line-soft); border-radius: 12px;
+      padding: 10px 12px; font-weight: 800; font-size: 0.9rem; transition: .15s;
+    }
+    .tab-btn.active {
+      background: var(--chalk); color: #111827; border-color: var(--chalk);
+    }
+
+    .mode-tabs { display: flex; gap: 8px; margin: 10px 0 16px; }
+    .mode-btn {
+      flex: 1; cursor: pointer; padding: 10px 12px; border-radius: 999px;
+      background: transparent; color: var(--ink); border: 1px solid var(--line);
+      font-weight: 800; font-size: 0.88rem;
+    }
+    .mode-btn.active { background: rgba(250, 204, 21, 0.2); border-color: var(--chalk); color: var(--chalk); }
+
+    .board {
+      background: linear-gradient(180deg, rgba(27, 64, 47, 0.95) 0%, rgba(16, 42, 31, 0.96) 100%);
+      border: 2px solid var(--line); border-radius: 22px; padding: 22px 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .board-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 14px; font-size: 0.84rem; color: var(--chalk-soft); font-weight: 800;
+    }
+    .pill {
+      background: rgba(255, 107, 107, 0.18); border: 1px solid rgba(255, 107, 107, 0.55);
+      color: #ffd3d3; border-radius: 999px; padding: 3px 10px; font-size: 0.78rem; font-weight: 800;
+    }
+    .timer-track {
+      width: 100%; height: 8px; background: rgba(255,255,255,0.14); border-radius: 999px;
+      overflow: hidden; margin-bottom: 16px;
+    }
+    .timer-fill { height: 100%; background: var(--chalk); width: 100%; transition: width 0.1s linear; }
+
+    .card-title { font-size: 1.28rem; font-weight: 900; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .card-prompt { font-size: 0.98rem; color: #e2e8f0; margin: 0 0 18px; }
+    .reveal-box {
+      background: var(--card-deep); border: 1px dashed var(--line);
+      border-radius: 14px; padding: 16px; margin-top: 12px;
+    }
+    .hook {
+      background: rgba(250, 204, 21, 0.16); border-left: 4px solid var(--chalk);
+      padding: 10px 14px; border-radius: 8px; color: var(--chalk-soft);
+      font-weight: 900; font-size: 1.02rem; margin: 10px 0;
+    }
+    .fact { white-space: pre-line; font-weight: 700; color: #fff; font-size: 0.95rem; margin: 6px 0; }
+    table.mini { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.86rem; }
+    table.mini th, table.mini td {
+      border-top: 1px solid var(--line-soft); padding: 8px 6px; text-align: left; vertical-align: top;
+    }
+    table.mini td.val { color: var(--chalk); font-weight: 800; white-space: nowrap; }
+
+    .choice-list { display: grid; gap: 10px; margin: 14px 0; }
+    .choice-btn {
+      width: 100%; text-align: left; cursor: pointer;
+      background: var(--card-deep); color: var(--ink);
+      border: 1.5px solid var(--line-soft); border-radius: 12px;
+      padding: 13px 14px; font-size: 0.94rem; font-weight: 700;
+      display: flex; align-items: flex-start; gap: 10px; transition: .12s;
+    }
+    .choice-btn:hover:not(:disabled) { border-color: var(--chalk); background: rgba(250, 204, 21, 0.08); }
+    .choice-btn .num { color: var(--chalk); font-weight: 900; flex-shrink: 0; }
+    .choice-btn.correct { border-color: var(--green); background: rgba(52, 211, 153, 0.16); color: #ecfdf5; }
+    .choice-btn.wrong { border-color: var(--red); background: rgba(255, 107, 107, 0.16); color: #fef2f2; }
+
+    .explain {
+      margin-top: 12px; padding: 13px 14px; border-radius: 12px;
+      background: rgba(11, 29, 21, 0.92); border: 1px solid var(--line);
+      font-size: 0.9rem; color: #f1f5f9;
+    }
+    .explain strong { color: var(--chalk); }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .btn {
+      cursor: pointer; border: none; border-radius: 12px; padding: 12px 16px;
+      font-weight: 900; font-size: 0.93rem; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+    }
+    .btn-primary { background: var(--chalk); color: #111827; }
+    .btn-ghost { background: rgba(255,255,255,0.08); color: var(--ink); border: 1px solid var(--line-soft); }
+    .btn-sm { padding: 8px 12px; font-size: 0.82rem; border-radius: 10px; }
+
+    .wrong-item {
+      background: var(--card-deep); border: 1px solid var(--line-soft); border-radius: 14px;
+      padding: 14px; margin-bottom: 10px;
+    }
+    .wrong-item h3 { margin: 0 0 6px; font-size: 0.96rem; color: #fff; }
+    .wrong-item p { margin: 4px 0; font-size: 0.86rem; color: var(--muted); }
+
+    .funnel-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 26px;
+    }
+    .funnel-card {
+      background: rgba(11, 29, 21, 0.84); border: 1px solid var(--line-soft);
+      border-radius: var(--radius); padding: 18px;
+    }
+    .funnel-card h2 { margin: 0 0 6px; font-size: 1.05rem; color: var(--chalk); }
+    .funnel-card p { margin: 0 0 14px; font-size: 0.88rem; color: var(--muted); }
+
+    .faq { margin-top: 26px; border-top: 1px solid var(--line-soft); padding-top: 18px; }
+    .faq h2 { font-size: 1.05rem; margin: 0 0 10px; }
+    .faq details {
+      background: rgba(11, 29, 21, 0.65); border: 1px solid var(--line-soft);
+      border-radius: 12px; padding: 11px 14px; margin-bottom: 8px;
+    }
+    .faq summary { cursor: pointer; font-weight: 800; font-size: 0.92rem; }
+    .faq details p { margin: 8px 0 0; font-size: 0.86rem; color: var(--muted); }
+
+    footer {
+      margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line-soft);
+      font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+    .hidden { display: none !important; }
+    @media (max-width: 520px) {
+      .stats-bar { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      .stat { padding: 10px 6px; }
+      .board { padding: 16px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">
+        <span>The Quokka Studio</span>
+        <span class="brand-badge">쿼카암기</span>
+      </a>
+      <nav class="nav-links">
+        <a href="https://tools.thequokkacompany.com/byte-counter?ct=ghp-quokkamemo-1226">바이트 계산기</a>
+        <a href="https://thequokkacompany.com/quokkamemo/privacy.html">개인정보</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">강철판 쌤 · 공기업 &amp; 국가기술자격 무료 학습 허브</span>
+      <h1>눈으로만 보면 시험장 가서 또 틀립니다.<br><span>3초 두문자 + 10초 퀴즈</span>로 바로 외우세요.</h1>
+      <p class="lead">고졸 공기업 기계직, 산업안전기사 필기, 정보처리기사 필기 핵심 개념 50장과 자체 창작 50문항을 회원가입 없이 브라우저에서 즉시 풀 수 있습니다.</p>
+    </section>
+
+    <section class="stats-bar" aria-label="학습 현황">
+      <div class="stat"><strong id="stat-total">50</strong><small>수록 카드 / 문항</small></div>
+      <div class="stat"><strong id="stat-solved">0</strong><small>오늘 푼 문제</small></div>
+      <div class="stat"><strong id="stat-wrong">0</strong><small>오답 노트 저장</small></div>
+    </section>
+
+    <div class="tabs" id="exam-tabs" role="tablist" aria-label="시험 과목 선택"></div>
+
+    <div class="mode-tabs" role="tablist" aria-label="학습 모드">
+      <button type="button" class="mode-btn active" data-mode="flash">3초 플래시카드</button>
+      <button type="button" class="mode-btn" data-mode="quiz">10초 실전 퀴즈</button>
+      <button type="button" class="mode-btn" data-mode="wrong">오답 노트 (<span id="wrong-badge">0</span>)</button>
+    </div>
+
+    <main class="board" id="board">
+      <div id="flash-view">
+        <div class="board-head">
+          <span id="flash-meta">로딩 중...</span>
+          <span class="pill" id="flash-subject">핵심 빈출</span>
+        </div>
+        <h2 class="card-title" id="flash-title">핵심 암기 카드를 불러오고 있습니다</h2>
+        <p class="card-prompt" id="flash-prompt"></p>
+        <div id="flash-answer" class="reveal-box hidden">
+          <div class="hook" id="flash-hook"></div>
+          <div class="fact" id="flash-fact"></div>
+          <table class="mini" id="flash-table"></table>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-reveal">3초 두문자 · 정답 보기</button>
+          <button type="button" class="btn btn-ghost" id="btn-flash-prev">이전</button>
+          <button type="button" class="btn btn-ghost" id="btn-flash-next">다음 카드</button>
+          <button type="button" class="btn btn-ghost" id="btn-flash-rand">랜덤</button>
+        </div>
+      </div>
+
+      <div id="quiz-view" class="hidden">
+        <div class="board-head">
+          <span id="quiz-meta">실전 퀴즈</span>
+          <span class="pill" id="quiz-timer-label">10.0초</span>
+        </div>
+        <div class="timer-track"><div class="timer-fill" id="quiz-timer-fill"></div></div>
+        <h2 class="card-title" id="quiz-question">문제를 불러오고 있습니다</h2>
+        <div class="choice-list" id="quiz-choices"></div>
+        <div class="explain hidden" id="quiz-explain"></div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="btn-quiz-next">다음 문제</button>
+          <button type="button" class="btn btn-ghost" id="btn-quiz-rand">랜덤 출제</button>
+        </div>
+      </div>
+
+      <div id="wrong-view" class="hidden">
+        <div class="board-head">
+          <span>오답 노트 (기기 내부 저장)</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-clear-wrong">비우기</button>
+        </div>
+        <div id="wrong-list"></div>
+      </div>
+    </main>
+
+    <section class="funnel-grid">
+      <article class="funnel-card">
+        <h2>서류·생기부 글자수 바이트 체크</h2>
+        <p>공기업 입사지원서나 학교생활기록부 제출 전 한글·줄바꿈 바이트 초과 실수를 브라우저에서 바로 점검하세요.</p>
+        <div class="actions" style="margin-top:0">
+          <a class="btn btn-primary btn-sm" href="https://tools.thequokkacompany.com/byte-counter?ct=ghp-quokkamemo-1226">바이트 계산기 열기</a>
+          <a class="btn btn-ghost btn-sm" href="https://tools.thequokkacompany.com/neis-byte?ct=ghp-quokkamemo-1226">생기부 전용</a>
+        </div>
+      </article>
+      <article class="funnel-card">
+        <h2>쿼카암기 (QuokkaMemo) iOS 앱</h2>
+        <p>현재 iOS 앱 심사 대기 중입니다. 공개 즉시 하루 5카드 퀘스트, 스트릭, 시각 연상 일러스트, 오답 자동 복습 큐를 iPhone에서 바로 쓸 수 있습니다.</p>
+        <div class="actions" style="margin-top:0">
+          <a class="btn btn-ghost btn-sm" href="https://thequokkacompany.com/quokkamemo/privacy.html">개인정보 처리방침</a>
+          <a class="btn btn-ghost btn-sm" href="../">지원 허브</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="faq">
+      <h2>자주 묻는 질문</h2>
+      <details>
+        <summary>기출 원문을 복사해 둔 자료인가요?</summary>
+        <p>아닙니다. 공개된 핵심 개념·공식·법령 수치만 추출하여 모든 두문자 연상표, 4지선다 문제, 해설을 100% 자체 집필·창작했습니다.</p>
+      </details>
+      <details>
+        <summary>내 퀴즈 기록과 오답 노트는 어디에 저장되나요?</summary>
+        <p>사용 중인 브라우저의 내부 저장소(localStorage)에만 보관되며 외부 서버로 전송되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>법령이나 기준 수치가 바뀌면 어떻게 되나요?</summary>
+        <p>출제 기준 변경 사항은 정기 검증을 거쳐 원격 데이터에 반영하며, 실전 응시 전 국가법령정보센터 최신 고시와 함께 확인하는 것을 권장합니다.</p>
+      </details>
+    </section>
+
+    <footer>
+      <span>© 2026 The Quokka Company · 더쿼카스튜디오</span>
+      <span><a href="https://tools.thequokkacompany.com/?ct=ghp-quokkamemo-1226">무료 웹 도구 모음</a> · <a href="https://mac.thequokkacompany.com/?ct=ghp-quokkamemo-1226">Mac 앱 스토어</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const FALLBACK_DATA = {
+      exams: [
+        {
+          id: "public-mech",
+          name: "고졸 공기업 기계직",
+          cards: [
+            {
+              id: "pm-01", subject: "재료역학", title: "훅의 법칙 · 푸아송비 · 응력 순서",
+              prompt: "응력과 변형률의 관계, 등방성 재료 푸아송비 범위, 응력 크기 순서는?",
+              coreFact: "σ = E·ε · 푸아송비 0 ≤ ν ≤ 0.5 (금속 ≈ 0.3)\n응력 크기: 극한강도 > 항복점 > 탄성한도 > 허용응력 > 사용응력",
+              mnemonicHook: "극·항·탄·허·사! \"극한에 항복하면 탄식허며 사과!\"",
+              tableRows: [
+                { label: "응력 순서", value: "극 > 항 > 탄 > 허 > 사", note: "안전율 = 기준강도/허용응력" }
+              ]
+            }
+          ],
+          questions: [
+            {
+              id: "pm-q1", question: "일반적인 등방성 탄성 재료에서 푸아송비(ν)의 이론적 범위는?",
+              choices: ["0 ≤ ν ≤ 0.5", "0.5 ≤ ν ≤ 1.0", "−1.0 ≤ ν ≤ 0", "1.0 ≤ ν ≤ 2.0"],
+              answerIndex: 0, explanation: "등방성 재료의 이론적 푸아송비 범위는 0~0.5이며 금속은 약 0.3입니다."
+            }
+          ]
+        },
+        {
+          id: "industrial-safety",
+          name: "산업안전기사 필기",
+          cards: [
+            {
+              id: "is-01", subject: "안전관리론", title: "하인리히 vs 버드 재해 비율",
+              prompt: "하인리히 법칙과 버드의 신 도미노 이론에서 재해 발생 비율은 각각 어떻게 되나요?",
+              coreFact: "하인리히 1 : 29 : 300 (중상:경상:무상해)\n버드 1 : 10 : 30 : 600 (중대:경상:물적손실:아차)",
+              mnemonicHook: "하나는 이십구 삼백! / 버스는 일등석 십·삼십·육백!",
+              tableRows: [
+                { label: "하인리히", value: "1 : 29 : 300", note: "불안전한 행동·상태" },
+                { label: "버드(신)", value: "1 : 10 : 30 : 600", note: "관리자의 통제 부족" }
+              ]
+            }
+          ],
+          questions: [
+            {
+              id: "is-q1", question: "버드(Bird)의 신 도미노 모델에서 사고를 부르는 가장 근본적인 첫 단계로 강조한 요소는?",
+              choices: ["타고난 유전적 결함", "관리자의 통제 부족", "작업자의 순간 실수", "장비 노후에 따른 물적 손실"],
+              answerIndex: 1, explanation: "버드는 근본 원인으로 '관리자의 통제 부족'을 첫 번째 도미노로 제시했습니다."
+            }
+          ]
+        }
+      ]
+    };
+
+    const LS_WRONG = "qm_web_wrong_v1";
+    const LS_SOLVED = "qm_web_solved_v1";
+    let DATA = FALLBACK_DATA;
+    let examIdx = 0;
+    let mode = "flash";
+    let cardIdx = 0;
+    let qIdx = 0;
+    let answered = false;
+    let timerId = null;
+    let timerStart = 0;
+    const QUIZ_MS = 10000;
+
+    const $ = id => document.getElementById(id);
+    const getWrong = () => { try { return JSON.parse(localStorage.getItem(LS_WRONG) || "[]"); } catch { return []; } };
+    const setWrong = arr => { try { localStorage.setItem(LS_WRONG, JSON.stringify(arr.slice(0, 60))); } catch {} updateStats(); };
+    const getSolved = () => {
+      try {
+        const d = JSON.parse(localStorage.getItem(LS_SOLVED) || "{}");
+        const today = new Date().toISOString().slice(0, 10);
+        return d.date === today ? (d.count || 0) : 0;
+      } catch { return 0; }
+    };
+    const incSolved = () => {
+      try {
+        const today = new Date().toISOString().slice(0, 10);
+        localStorage.setItem(LS_SOLVED, JSON.stringify({ date: today, count: getSolved() + 1 }));
+      } catch {}
+      updateStats();
+    };
+
+    function currentExam() { return DATA.exams[examIdx] || DATA.exams[0]; }
+
+    function updateStats() {
+      const total = DATA.exams.reduce((a, e) => a + (e.cards ? e.cards.length : 0), 0);
+      $("stat-total").textContent = String(total);
+      $("stat-solved").textContent = String(getSolved());
+      const wc = getWrong().length;
+      $("stat-wrong").textContent = String(wc);
+      $("wrong-badge").textContent = String(wc);
+    }
+
+    function renderExamTabs() {
+      const wrap = $("exam-tabs");
+      wrap.innerHTML = "";
+      DATA.exams.forEach((ex, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "tab-btn" + (i === examIdx ? " active" : "");
+        b.textContent = `${ex.name} (${(ex.cards || []).length})`;
+        b.onclick = () => { examIdx = i; cardIdx = 0; qIdx = 0; renderExamTabs(); renderCurrentMode(); };
+        wrap.appendChild(b);
+      });
+    }
+
+    function stopTimer() {
+      if (timerId) { clearInterval(timerId); timerId = null; }
+    }
+
+    function renderFlash() {
+      stopTimer();
+      const ex = currentExam();
+      const cards = ex.cards || [];
+      if (!cards.length) return;
+      cardIdx = ((cardIdx % cards.length) + cards.length) % cards.length;
+      const c = cards[cardIdx];
+      $("flash-meta").textContent = `${ex.name} · 카드 ${cardIdx + 1} / ${cards.length}`;
+      $("flash-subject").textContent = c.subject || "핵심 빈출";
+      $("flash-title").textContent = c.title || "";
+      $("flash-prompt").textContent = c.prompt || "";
+      $("flash-hook").textContent = c.mnemonicHook || "";
+      $("flash-fact").textContent = c.coreFact || "";
+      const tbl = $("flash-table");
+      tbl.innerHTML = "";
+      (c.tableRows || []).forEach(r => {
+        const tr = document.createElement("tr");
+        const td1 = document.createElement("td"); td1.textContent = r.label || "";
+        const td2 = document.createElement("td"); td2.className = "val"; td2.textContent = r.value || "";
+        const td3 = document.createElement("td"); td3.textContent = r.note || "";
+        tr.append(td1, td2, td3);
+        tbl.appendChild(tr);
+      });
+      $("flash-answer").classList.add("hidden");
+      $("btn-reveal").textContent = "3초 두문자 · 정답 보기";
+    }
+
+    function startQuizTimer(q) {
+      stopTimer();
+      timerStart = Date.now();
+      $("quiz-timer-fill").style.width = "100%";
+      $("quiz-timer-label").textContent = "10.0초";
+      timerId = setInterval(() => {
+        const left = Math.max(0, QUIZ_MS - (Date.now() - timerStart));
+        $("quiz-timer-fill").style.width = `${(left / QUIZ_MS) * 100}%`;
+        $("quiz-timer-label").textContent = `${(left / 1000).toFixed(1)}초`;
+        if (left <= 0 && !answered) {
+          stopTimer();
+          handleChoice(-1, q);
+        }
+      }, 100);
+    }
+
+    function handleChoice(idx, q) {
+      if (answered) return;
+      answered = true;
+      stopTimer();
+      incSolved();
+      const ex = currentExam();
+      const btns = Array.from($("quiz-choices").querySelectorAll("button"));
+      btns.forEach((b, i) => {
+        b.disabled = true;
+        if (i === q.answerIndex) b.classList.add("correct");
+        else if (i === idx) b.classList.add("wrong");
+      });
+      const ok = idx === q.answerIndex;
+      const explain = $("quiz-explain");
+      const ansText = q.choices[q.answerIndex] || "";
+      explain.innerHTML = "";
+      const st = document.createElement("strong");
+      st.textContent = ok ? "정답입니다! " : (idx === -1 ? "시간 초과! " : "아쉽습니다! ");
+      const tx = document.createTextNode(`정답: ${q.answerIndex + 1}번 (${ansText}) · ${q.explanation || ""}`);
+      explain.append(st, tx);
+      explain.classList.remove("hidden");
+
+      if (!ok) {
+        const arr = getWrong().filter(item => item.id !== q.id);
+        arr.unshift({
+          id: q.id,
+          exam: ex.name,
+          question: q.question,
+          answer: `${q.answerIndex + 1}번 (${ansText})`,
+          explanation: q.explanation || ""
+        });
+        setWrong(arr);
+      }
+    }
+
+    function renderQuiz() {
+      const ex = currentExam();
+      const qs = ex.questions || [];
+      if (!qs.length) return;
+      qIdx = ((qIdx % qs.length) + qs.length) % qs.length;
+      const q = qs[qIdx];
+      answered = false;
+      $("quiz-meta").textContent = `${ex.name} · 문제 ${qIdx + 1} / ${qs.length}`;
+      $("quiz-question").textContent = `Q. ${q.question}`;
+      $("quiz-explain").classList.add("hidden");
+      const box = $("quiz-choices");
+      box.innerHTML = "";
+      const nums = ["①", "②", "③", "④"];
+      (q.choices || []).forEach((ch, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "choice-btn";
+        const sp = document.createElement("span"); sp.className = "num"; sp.textContent = nums[i] || String(i + 1);
+        const lb = document.createElement("span"); lb.textContent = ch;
+        b.append(sp, lb);
+        b.onclick = () => handleChoice(i, q);
+        box.appendChild(b);
+      });
+      startQuizTimer(q);
+    }
+
+    function renderWrong() {
+      stopTimer();
+      const list = $("wrong-list");
+      const arr = getWrong();
+      list.innerHTML = "";
+      if (!arr.length) {
+        const p = document.createElement("p");
+        p.style.color = "#cbd5e1";
+        p.textContent = "아직 저장된 오답이 없습니다. 10초 실전 퀴즈를 풀다 틀리거나 시간이 초과되면 자동으로 여기에 모입니다.";
+        list.appendChild(p);
+        return;
+      }
+      arr.forEach(item => {
+        const div = document.createElement("div");
+        div.className = "wrong-item";
+        const h3 = document.createElement("h3"); h3.textContent = `[${item.exam}] ${item.question}`;
+        const p1 = document.createElement("p"); p1.style.color = "#facc15"; p1.textContent = `정답: ${item.answer}`;
+        const p2 = document.createElement("p"); p2.textContent = item.explanation;
+        div.append(h3, p1, p2);
+        list.appendChild(div);
+      });
+    }
+
+    function renderCurrentMode() {
+      $("flash-view").classList.toggle("hidden", mode !== "flash");
+      $("quiz-view").classList.toggle("hidden", mode !== "quiz");
+      $("wrong-view").classList.toggle("hidden", mode !== "wrong");
+      document.querySelectorAll(".mode-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
+      if (mode === "flash") renderFlash();
+      else if (mode === "quiz") renderQuiz();
+      else renderWrong();
+    }
+
+    document.querySelectorAll(".mode-btn").forEach(b => {
+      b.onclick = () => { mode = b.dataset.mode; renderCurrentMode(); };
+    });
+    $("btn-reveal").onclick = () => {
+      const box = $("flash-answer");
+      const hidden = box.classList.toggle("hidden");
+      $("btn-reveal").textContent = hidden ? "3초 두문자 · 정답 보기" : "정답 숨기기";
+    };
+    $("btn-flash-prev").onclick = () => { cardIdx--; renderFlash(); };
+    $("btn-flash-next").onclick = () => { cardIdx++; renderFlash(); };
+    $("btn-flash-rand").onclick = () => {
+      const len = (currentExam().cards || []).length || 1;
+      cardIdx = Math.floor(Math.random() * len);
+      renderFlash();
+    };
+    $("btn-quiz-next").onclick = () => { qIdx++; renderQuiz(); };
+    $("btn-quiz-rand").onclick = () => {
+      const len = (currentExam().questions || []).length || 1;
+      qIdx = Math.floor(Math.random() * len);
+      renderQuiz();
+    };
+    $("btn-clear-wrong").onclick = () => { setWrong([]); renderWrong(); };
+
+    async function boot() {
+      try {
+        const res = await fetch("./data/exams.json", { cache: "no-cache" });
+        if (res.ok) {
+          const json = await res.json();
+          if (json && Array.isArray(json.exams) && json.exams.length) {
+            DATA = json;
+            // Start on public-mech (고졸 공기업 기계직) to align with EP.01
+            const mechIdx = DATA.exams.findIndex(e => e.id === "public-mech");
+            examIdx = mechIdx >= 0 ? mechIdx : 0;
+          }
+        }
+      } catch {}
+      updateStats();
+      renderExamTabs();
+      renderCurrentMode();
+    }
+    boot();
+  </script>
+</body>
+</html>
