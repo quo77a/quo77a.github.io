@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>시험장 직전 멘붕 방지 체크리스트 5 &amp; SQL·정규화·열역학 3초 암기 | 쿼카암기</title>
+  <meta name="description" content="공기업 필기와 기사 시험(정보처리기사, 산업안전기사, 기계직) 시험장에서 실제로 가장 많이 감점되는 실수 5가지와 SQL·DB 정규화·열역학·위험물 3초 두문자 요약 가이드입니다.">
+  <link rel="canonical" href="https://quo77a.github.io/quokkamemo/guide-exam-checklist.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="공기업 · 기사 필기 시험장 멘붕 방지 체크리스트 5">
+  <meta property="og:description" content="OMR 밀림부터 단위 환산, 이상·초과 함정까지 시험 직전 1분 점검표와 핵심 두문자 요약을 무료로 확인하세요.">
+  <meta property="og:url" content="https://quo77a.github.io/quokkamemo/guide-exam-checklist.html">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "시험장 직전 가장 먼저 점검해야 할 감점 실수는 무엇인가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OMR 마킹 밀림, SI 단위 환산 누락(MPa, kPa, N, mm), 이상·이하·초과·미만 및 부정부어(아닌 것은) 오독이 가장 빈번한 감점 원인입니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "정보처리기사 SQL DDL·DML·DCL은 어떻게 빠르게 구분하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "DDL은 테이블 틀을 다루는 CREATE·ALTER·DROP, DML은 데이터를 다루는 SELECT·INSERT·UPDATE·DELETE, DCL은 권한과 트랜잭션을 제어하는 GRANT·REVOKE·COMMIT·ROLLBACK으로 묶어 기억하면 3초 만에 구분할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "핵심 암기 카드를 직접 뒤집고 퀴즈로 풀 수 있나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "네. 쿼카암기 무료 학습 허브에서 고졸 공기업 기계직, 산업안전기사 필기, 정보처리기사 필기 핵심 50카드와 10초 타이머 퀴즈, 자동 오답 노트를 회원가입 없이 바로 이용할 수 있습니다."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0f261c;
+      --bg-soft: #163628;
+      --card: #1b402f;
+      --card-deep: #0b1d15;
+      --line: rgba(250, 204, 21, 0.25);
+      --line-soft: rgba(255, 255, 255, 0.14);
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --chalk: #facc15;
+      --chalk-soft: #fef08a;
+      --green: #34d399;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 50% 0%, #1e4b36 0%, var(--bg) 52%, #0a1b13 100%);
+      color: var(--ink);
+      font-family: "Apple SD Gothic Neo", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--chalk-soft); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 18px 16px 56px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 8px 0 18px; border-bottom: 1px solid var(--line-soft);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; color: var(--ink); letter-spacing: -0.02em; }
+    .brand-badge {
+      background: var(--chalk); color: #111827; font-size: 0.78rem; font-weight: 900;
+      padding: 3px 8px; border-radius: 999px;
+    }
+    .nav-links { display: flex; gap: 14px; font-size: 0.9rem; color: var(--muted); flex-wrap: wrap; }
+    .hero { padding: 26px 0 18px; }
+    .eyebrow {
+      display: inline-block; color: var(--chalk); font-size: 0.85rem; font-weight: 800;
+      border: 1px solid var(--line); background: rgba(250, 204, 21, 0.08);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+    }
+    h1 { font-size: clamp(1.55rem, 4.2vw, 2.25rem); line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h1 span { color: var(--chalk); }
+    .lead { color: var(--muted); margin: 0; font-size: 1rem; }
+    .panel {
+      background: var(--card); border: 1px solid var(--line-soft); border-radius: var(--radius);
+      padding: 20px; margin-top: 18px;
+    }
+    .panel h2 { font-size: 1.18rem; margin: 0 0 12px; color: var(--chalk-soft); }
+    .check-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .check-item {
+      background: var(--card-deep); border: 1px solid var(--line-soft); border-radius: 12px;
+      padding: 12px 14px; display: grid; gap: 4px;
+    }
+    .check-item strong { color: var(--ink); font-size: 0.98rem; }
+    .check-item span { color: var(--muted); font-size: 0.92rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.92rem; }
+    th, td { border-bottom: 1px solid var(--line-soft); padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { color: var(--chalk); font-weight: 800; font-size: 0.86rem; }
+    td strong { color: var(--ink); }
+    .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+    .video-card {
+      background: var(--card-deep); border: 1px solid var(--line-soft); border-radius: 12px;
+      padding: 12px 14px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .video-card small { color: var(--green); font-weight: 800; font-size: 0.78rem; }
+    .video-card strong { color: var(--ink); font-size: 0.94rem; line-height: 1.35; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 11px 16px; border-radius: 12px; font-weight: 800; font-size: 0.94rem;
+      border: 1px solid transparent; cursor: pointer; text-decoration: none;
+    }
+    .btn:hover { text-decoration: none; filter: brightness(1.05); }
+    .btn-primary { background: var(--chalk); color: #111827; }
+    .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
+    .faq details {
+      background: var(--card-deep); border: 1px solid var(--line-soft); border-radius: 12px;
+      padding: 12px 14px; margin-top: 10px;
+    }
+    .faq summary { cursor: pointer; font-weight: 800; color: var(--ink); }
+    .faq p { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+    footer {
+      margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line-soft);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      font-size: 0.85rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./?ct=pages-exam-checklist-1230">
+        <span>The Quokka Studio</span>
+        <span class="brand-badge">쿼카암기</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./?ct=pages-exam-checklist-1230">플래시카드·퀴즈</a>
+        <a href="https://tools.thequokkacompany.com/byte-counter?ct=pages-exam-checklist-1230">바이트 계산기</a>
+        <a href="https://thequokkacompany.com/quokkamemo/privacy.html">개인정보</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">강철판 쌤 · 시험 직전 1분 복습 노트</span>
+      <h1>시험장 가서 또 틀리는 <span>멘붕 실수 5가지</span>와 3초 암기 핵심 요약</h1>
+      <p class="lead">실력이 부족해서 떨어지는 경우보다 조건 오독, 단위 환산, 마킹 실수로 1~2문항을 놓치는 경우가 더 많습니다. 입실 전 아래 5단계 점검표와 과목별 두문자 표만 가볍게 훑고 들어가세요.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./?ct=pages-exam-checklist-1230">무료 50카드 · 10초 퀴즈 풀기</a>
+        <a class="btn btn-ghost" href="https://tools.thequokkacompany.com/byte-counter?ct=pages-exam-checklist-1230">자소서 바이트 계산기</a>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="시험장 멘붕 방지 체크리스트">
+      <h2>1. 시험장 직전 멘붕 방지 체크리스트 5</h2>
+      <ul class="check-list">
+        <li class="check-item">
+          <strong>1) OMR 마킹 5문항 단위 교차 확인</strong>
+          <span>끝까지 다 푼 뒤 한 번에 옮기다 한 칸씩 밀리면 복구가 어렵습니다. 5문항마다 문제지 번호와 답안지 번호의 일의 자리를 맞춰 보세요.</span>
+        </li>
+        <li class="check-item">
+          <strong>2) SI 단위 환산 먼저 동그라미 치기</strong>
+          <span>기계직과 산업안전기사 계산 문제는 MPa, kPa, N, mm, m, kg 단위를 섞어 함정을 팝니다. 계산기를 누르기 전에 모든 숫자를 기본 단위로 먼저 통일하세요.</span>
+        </li>
+        <li class="check-item">
+          <strong>3) 이상·이하 vs 초과·미만 경계값 체크</strong>
+          <span>안전기준과 법령 수치는 경계 숫자가 포함되는지 여부가 정답을 가릅니다. 지문에 이상·이하·초과·미만이 보이면 즉시 밑줄을 그으세요.</span>
+        </li>
+        <li class="check-item">
+          <strong>4) 부정 질문("아닌 것은", "틀린 것은") 표시</strong>
+          <span>아는 문제일수록 급하게 읽고 1번이 맞아 보여 그대로 찍는 실수가 잦습니다. 부정어에 동그라미를 쳐 두고 소거법으로 X, O를 표시하세요.</span>
+        </li>
+        <li class="check-item">
+          <strong>5) 60초 초과 문제는 별표 치고 일단 넘기기</strong>
+          <span>한 문제에 매달리면 뒤에 있는 10초짜리 암기 문제 3개를 놓칩니다. 시간이 막히면 바로 별표 후 다음 문항으로 이동하고, 남은 시간에 돌아오세요.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-label="핵심 과목 3초 두문자 요약표">
+      <h2>2. 시험 직전 과목별 3초 두문자 요약표</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>과목 / 주제</th>
+            <th>3초 두문자</th>
+            <th>시험장 핵심 포인트</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>정처기 SQL 구분</strong></td>
+            <td>틀 · 알 · 권</td>
+            <td>DDL(테이블 틀: CREATE, ALTER, DROP) / DML(데이터: SELECT, INSERT, UPDATE, DELETE) / DCL(권한·제어: GRANT, REVOKE, COMMIT, ROLLBACK)</td>
+          </tr>
+          <tr>
+            <td><strong>정처기 DB 정규화</strong></td>
+            <td>도 · 부 · 이 · 결 · 다 · 조</td>
+            <td>1NF 원자값(도메인) → 2NF 부분 함수 종속 제거 → 3NF 이행 함수 종속 제거 → BCNF 결정자 후보키 → 4NF 다치 종속 → 5NF 조인 종속</td>
+          </tr>
+          <tr>
+            <td><strong>기계직 열역학 법칙</strong></td>
+            <td>0평 · 1보 · 2방 · 3영</td>
+            <td>0법칙 열평형 → 1법칙 에너지 보존 → 2법칙 방향성과 엔트로피 → 3법칙 절대영도(0K)</td>
+          </tr>
+          <tr>
+            <td><strong>산안기 위험물 6종</strong></td>
+            <td>폭 · 물 · 산 · 인 · 가 · 급</td>
+            <td>폭발성·물반응성·산화성·인화성·가연성·급성독성 기준 물질 구분, 특히 물반응성 금속과 소화 방법 연계 주의</td>
+          </tr>
+          <tr>
+            <td><strong>재료역학 응력 순서</strong></td>
+            <td>극 &gt; 항 &gt; 탄 &gt; 허 &gt; 사</td>
+            <td>극한강도 &gt; 항복점 &gt; 탄성한도 &gt; 허용응력 &gt; 사용응력 (안전율 = 기준강도 ÷ 허용응력)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel" aria-label="강철판 쌤 30초 쇼츠 복습 영상">
+      <h2>3. 30초 쇼츠로 소리 내어 복습하기</h2>
+      <p class="lead">눈으로만 읽지 말고 출퇴근·쉬는 시간에 30초 쇼츠로 한 번 더 확인하세요.</p>
+      <div class="video-grid">
+        <a class="video-card" href="https://youtube.com/shorts/r-SRF8lLRVU" target="_blank" rel="noopener">
+          <small>EP.11 · 시험장 참사</small>
+          <strong>시험장 멘붕 참사 TOP 3, 몇 번에서 뜨끔했냐?</strong>
+        </a>
+        <a class="video-card" href="https://youtube.com/shorts/XCWJ5pgDxr8" target="_blank" rel="noopener">
+          <small>EP.12 · 정처기 SQL</small>
+          <strong>SQL DDL·DML·DCL 3초 암기법 (틀·알·권)</strong>
+        </a>
+        <a class="video-card" href="https://youtube.com/shorts/GERH5rjeVto" target="_blank" rel="noopener">
+          <small>EP.09 · 정처기 DB</small>
+          <strong>DB 정규화 1~5단계 3초 암기법 (도·부·이·결·다·조)</strong>
+        </a>
+        <a class="video-card" href="https://youtube.com/shorts/xcntu-37MZU" target="_blank" rel="noopener">
+          <small>EP.08 · 기계직 열역학</small>
+          <strong>열역학 제0·1·2·3법칙 한 줄 정리 (0평·1보·2방·3영)</strong>
+        </a>
+        <a class="video-card" href="https://youtube.com/shorts/VuGLPatthZs" target="_blank" rel="noopener">
+          <small>EP.10 · 산안기 위험물</small>
+          <strong>위험물 분류 6종 &amp; 물반응성 금속 3초 컷</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="panel faq" aria-label="자주 묻는 질문">
+      <h2>자주 묻는 질문</h2>
+      <details>
+        <summary>여기에 정리된 개념과 퀴즈는 무료인가요?</summary>
+        <p>네. 쿼카암기 웹 학습 허브의 핵심 50카드와 10초 타이머 퀴즈, 자동 오답 노트는 회원가입 없이 무료로 이용할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>오답 노트는 기기를 바꾸면 사라지나요?</summary>
+        <p>개인정보 보호를 위해 외부 서버로 전송하지 않고 현재 브라우저 내부 저장소(localStorage)에만 보관합니다.</p>
+      </details>
+      <details>
+        <summary>자소서 글자수·바이트 제한도 바로 확인할 수 있나요?</summary>
+        <p>상단의 바이트 계산기에서 공기업·나이스(NEIS) 기준 UTF-8 및 한글 바이트를 즉시 점검할 수 있습니다.</p>
+      </details>
+    </section>
+
+    <footer>
+      <span>© 2026 The Quokka Company · 문의 contact@thequokkacompany.com</span>
+      <span><a href="./?ct=pages-exam-checklist-1230">쿼카암기 홈</a> · <a href="https://tools.thequokkacompany.com/?ct=pages-exam-checklist-1230">무료 웹 도구 모음</a></span>
+    </footer>
+  </div>
+</body>
+</html>
