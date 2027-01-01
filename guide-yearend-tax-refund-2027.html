@@ -3,30 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>2027 연말정산 간소화 열리기 전, 환급 vs 추가납부 1분 사전 점검 체크리스트</title>
-  <meta name="description" content="총급여 25% 카드 문턱, 의료비 3% 기준, 월세·연금계좌 세액공제까지 연말정산 간소화 서비스 열리기 전에 미리 점검하는 실전 가이드입니다.">
+  <title>2027 연말정산 환급금 조회 전 1분 점검: 카드 문턱·누락 영수증 기준표</title>
+  <meta name="description" content="2027 연말정산 환급금 조회와 간소화 서비스 열리기 전에 확인해야 할 총급여 25% 카드 문턱, 결제수단별 공제율 비교표, 누락되기 쉬운 영수증 4종 체크리스트와 FAQ입니다.">
+  <meta property="article:modified_time" content="2027-01-01T14:35:00+09:00">
   <link rel="canonical" href="https://quo77a.github.io/guide-yearend-tax-refund-2027.html">
   <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .bluf-box{background:#f5f7ff;border-left:4px solid #3b5bdb;padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:1.02rem;line-height:1.6}
+    table{width:100%;border-collapse:collapse;margin:18px 0 28px;font-size:0.95rem}
+    th,td{border:1px solid #d7dde8;padding:11px 12px;text-align:left;vertical-align:top}
+    th{background:#f1f4f9;font-weight:700}
+    .meta-line{color:#5c6677;font-size:0.88rem;margin:6px 0 18px}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "연말정산에서 신용카드와 체크카드는 어떤 비율로 쓰는 게 유리한가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "총급여의 25%까지는 공제율이 낮은 신용카드로 기본 문턱을 채우고, 25% 초과분부터 체크카드·현금영수증·전통시장·대중교통 비중을 높이는 방식이 일반적입니다."
-        }
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "연말정산 환급금 조회 전 가장 먼저 확인해야 할 기준은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "총급여의 25%에 해당하는 카드 공제 기본 문턱과, 국세청 간소화 자료에서 자동으로 빠지기 쉬운 월세·안경·기부금·교복비 영수증 4가지를 먼저 점검하는 것이 가장 빠릅니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "신용카드와 체크카드는 어떤 비율로 쓰는 것이 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일반적으로 총급여의 25%까지는 신용카드로 기본 문턱을 채우고, 25% 초과분부터 공제율이 더 높은 체크카드·현금영수증·전통시장·대중교통 비중을 높이는 방식이 유리합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "간소화 서비스에서 자동으로 빠지기 쉬운 항목은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "월세 세액공제 증빙(임대차계약서·주민등록등본·계좌이체 내역), 시력보정용 안경·콘택트렌즈 구입 영수증, 간소화 미연동 단체 기부금 영수증, 취학 전 아동 학원비 및 일부 교복 구입비는 직접 챙기는 편이 안전합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "환급금 예상 금액은 어디에서 미리 계산해 볼 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "브라우저에서 별도 설치나 회원가입 없이 tools.thequokkacompany.com/year-end-tax 계산기로 예상 환급 방향을 미리 점검할 수 있습니다. 최종 확정 세액은 국세청 홈택스 공식 자료 기준으로 확인하세요."
+            }
+          }
+        ]
       },
       {
-        "@type": "Question",
-        "name": "간소화 자료에서 자동으로 빠지기 쉬운 항목은 무엇인가요?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "안경·콘택트렌즈 구입비, 월세 이체 내역 및 임대차계약서, 일부 보청기·교복 구입비, 종교단체 기부금 영수증 등은 간소화 조회에서 누락되기 쉬워 직접 챙기는 편이 안전합니다."
-        }
+        "@type": "HowTo",
+        "name": "2027 연말정산 환급금 조회 전 3단계 사전 점검",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "카드 공제 25% 문턱 및 결제수단 비중 점검",
+            "text": "총급여 25% 초과 구간에 체크카드·현금영수증·전통시장·대중교통 지출이 얼마나 반영됐는지 확인합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "간소화 누락 주의 영수증 4종 수거",
+            "text": "월세 이체 내역, 안경·렌즈 영수증, 기부금 영수증, 교복·학원비 내역을 미리 PDF나 사본으로 모읍니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "예상 환급 방향 사전 모의 계산",
+            "text": "무료 연말정산 계산기와 IRP 세액공제 계산기에 수치를 넣어 환급 또는 추가납부 방향을 먼저 확인합니다."
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "The Quokka 2027 연말정산 계산기",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web Browser (macOS, Windows, Mobile)",
+        "url": "https://tools.thequokkacompany.com/year-end-tax?ct=guide-aeo-tax-0101"
       }
     ]
   }
@@ -37,44 +96,108 @@
     <header>
       <a class="brand" href="./">The Quokka Company</a>
       <nav>
-        <a href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-yearend-0101">연말정산 계산기</a>
-        <a href="https://tools.thequokkacompany.com/pass?ct=guide-pass-0101">웹 도구 이용권</a>
+        <a href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-aeo-tax-0101">연말정산 계산기</a>
+        <a href="https://tools.thequokkacompany.com/irp-tax-credit?ct=guide-aeo-irp-0101">IRP 계산기</a>
+        <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-0101">웹 도구 이용권</a>
       </nav>
     </header>
     <main>
-      <div class="eyebrow">2027 연말정산 사전 점검 가이드</div>
-      <h1>2027 연말정산 간소화 열리기 전, 환급 vs 추가납부 1분 사전 점검 체크리스트</h1>
-      <p class="lead">매년 1월 중순 국세청 간소화 자료가 열리면 그때서야 "이번에도 토해내나?" 하고 부랴부랴 찾아보게 됩니다. 하지만 1월이 되면 이미 작년 지출은 끝난 상태라 <strong>누락 영수증 챙기기와 예상 세액 계산</strong>만이라도 미리 정리해 두면 훨씬 마음이 편합니다.</p>
+      <div class="eyebrow">2027 AEO·SEO 핵심 실전 가이드</div>
+      <h1>2027 연말정산 환급금 조회 전 1분 점검: 카드 문턱·누락 영수증 기준표</h1>
+      <div class="meta-line">최종 업데이트: 2027-01-01 KST · 작성: 더쿼카스튜디오</div>
 
-      <div class="actions">
-        <a class="button" href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-yearend-0101">무료 연말정산 계산기 열기</a>
-        <a class="button secondary" href="https://tools.thequokkacompany.com/irp-tax-credit?ct=guide-irp-0101">IRP 세액공제 계산기</a>
+      <div class="bluf-box">
+        <strong>핵심 요약:</strong> 연말정산 환급금 조회 전 <strong>총급여 25% 카드 문턱</strong>과 <strong>월세·안경·기부금·교육비 누락 영수증 4종</strong>을 먼저 챙기고, 브라우저 계산기로 환급 방향을 사전 점검하세요.
       </div>
 
-      <h2>1. 카드 공제 25% 문턱 먼저 확인</h2>
-      <ul>
-        <li><strong>문턱 구간:</strong> 총급여의 25%까지는 공제 대상에서 먼저 채워지는 구간입니다.</li>
-        <li><strong>초과 구간:</strong> 25%를 넘긴 금액부터 신용카드(15%)보다 체크카드·현금영수증(30%), 전통시장·대중교통(40%) 쪽이 유리합니다.</li>
-        <li><strong>맞벌이 부부 팁:</strong> 지출액이 비슷한 부부라면 무조건 연봉 높은 쪽이 아니라 총급여 25% 문턱이 낮은 쪽 카드를 집중해 계산해 보는 것도 좋습니다.</li>
-      </ul>
+      <div class="actions">
+        <a class="button" href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-aeo-tax-0101">연말정산 계산기 열기</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/irp-tax-credit?ct=guide-aeo-irp-0101">IRP 세액공제 계산기</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/salary-2027?ct=guide-aeo-salary-0101">2027 연봉 실수령 계산기</a>
+      </div>
 
-      <h2>2. 간소화에서 빠지기 쉬운 영수증 4가지</h2>
+      <h2>1. 결제수단별 소득공제율 기준표 (총급여 25% 초과분 기준)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>결제 수단</th>
+            <th>일반 공제율 기준</th>
+            <th>사전 점검 포인트</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>신용카드</strong></td>
+            <td>15%</td>
+            <td>총급여 25% 기본 문턱 구간을 먼저 채우는 데 적합</td>
+          </tr>
+          <tr>
+            <td><strong>체크카드 · 현금영수증</strong></td>
+            <td>30%</td>
+            <td>25% 초과 지출이 현금영수증 발급 누락 없이 잡혔는지 확인</td>
+          </tr>
+          <tr>
+            <td><strong>전통시장 · 대중교통</strong></td>
+            <td>40%</td>
+            <td>간소화 PDF에서 일반 사용분으로 잘못 분류되지 않았는지 대조</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>세법 개정 사항 및 세부 공제 한도는 매년 달라질 수 있으므로, 최종 신고 시에는 국세청 홈택스 공식 안내를 기준으로 확인해 주세요.</p>
+
+      <h2>2. 간소화 서비스에서 빠지기 쉬운 영수증 4종 점검표</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>항목</th>
+            <th>누락이 자주 생기는 이유</th>
+            <th>미리 준비할 증빙 서류</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>월세 세액공제</strong></td>
+            <td>개인 임대인 이체 내역 자동 미연동</td>
+            <td>주민등록등본, 임대차계약서 사본, 계좌이체 내역(명의 일치 확인)</td>
+          </tr>
+          <tr>
+            <td><strong>시력보정용 안경·렌즈</strong></td>
+            <td>가맹점별 자료 제출 지연 또는 누락</td>
+            <td>사용자 이름과 시력보정용 문구가 적힌 구입 영수증</td>
+          </tr>
+          <tr>
+            <td><strong>기부금 영수증</strong></td>
+            <td>일부 단체 간소화 미등록</td>
+            <td>발급 기관 직인이 찍힌 별도 기부금 영수증</td>
+          </tr>
+          <tr>
+            <td><strong>교복·취학 전 학원비</strong></td>
+            <td>교육비 전산 등록 누락</td>
+            <td>해당 기관에서 발급한 교육비 납입 증명서</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. 환급금 조회 전 3단계 실행 순서</h2>
       <ol>
-        <li><strong>월세 세액공제:</strong> 주민등록등본, 임대차계약서 사본, 계좌이체 내역(집주인 명의 일치 확인)</li>
-        <li><strong>시력보정용 안경·렌즈:</strong> 구입 영수증에 사용자 이름과 시력보정용 문구가 들어 있는지 체크</li>
-        <li><strong>기부금 영수증:</strong> 간소화에 잡히지 않는 단체는 발급 기관에서 별도 수령</li>
-        <li><strong>취학 전 아동 학원비·교복비:</strong> 교육비 공제 누락 여부를 직접 대조</li>
+        <li><strong>카드 25% 문턱 확인:</strong> 맞벌이 부부는 무조건 연봉 높은 쪽이 아니라 총급여 25% 문턱이 낮은 쪽 지출 합산도 함께 비교해 봅니다.</li>
+        <li><strong>누락 영수증 4종 정리:</strong> 제출용 서류를 한 폴더에 모아 두면 간소화 서비스 개통 직후 바로 회사 포털에 올릴 수 있습니다.</li>
+        <li><strong>모의 계산으로 방향 확인:</strong> <a href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-aeo-tax-0101"><strong>연말정산 계산기</strong></a>와 <a href="https://tools.thequokkacompany.com/irp-tax-credit?ct=guide-aeo-irp-0101"><strong>IRP 세액공제 계산기</strong></a>로 가입·설치 없이 미리 점검합니다.</li>
       </ol>
 
-      <h2>3. 연말·연초 서류 정리용 도구 모음</h2>
-      <p>가입이나 설치 없이 브라우저에서 바로 계산하고 결과만 확인해 보세요.</p>
+      <h2>4. 자주 묻는 질문 (FAQ)</h2>
+      <p><strong>Q. 간소화 자료는 열렸는데 바로 제출하면 안 되나요?</strong><br>월세·안경·일부 기부금과 교육비처럼 자동 반영되지 않는 항목이 있을 수 있으므로 위 4종 점검표와 대조한 뒤 제출하는 편이 안전합니다.</p>
+      <p><strong>Q. 2027년 실수령액 변화도 같이 계산해 볼 수 있나요?</strong><br>네. <a href="https://tools.thequokkacompany.com/salary-2027?ct=guide-aeo-salary-0101">2027 연봉 실수령 계산기</a>에서 브라우저로 바로 확인할 수 있습니다.</p>
+      <p><strong>Q. 계산기에 입력한 정보가 서버에 저장되나요?</strong><br>정확한 이용 조건과 지원 범위는 <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-0101">웹 도구 이용권 안내 페이지</a>와 각 도구 화면에서 확인해 주세요.</p>
+
+      <h2>관련 가이드</h2>
       <ul>
-        <li><a href="https://tools.thequokkacompany.com/year-end-tax?ct=guide-yearend-0101"><strong>연말정산 환급·추가납부 계산기</strong></a></li>
-        <li><a href="https://tools.thequokkacompany.com/irp-tax-credit?ct=guide-irp-0101"><strong>연금저축·IRP 세액공제 계산기</strong></a></li>
-        <li><a href="https://tools.thequokkacompany.com/pass?ct=guide-pass-0101"><strong>웹 도구 이용권 안내 보기</strong></a></li>
+        <li><a href="guide-hwp-pdf-convert-broken-fix-2027.html">한글파일 PDF 변환 설치 없이 하는 법: 표·글꼴 깨짐 해결 기준표</a></li>
+        <li><a href="guide-shift-work-calendar-app-onoff-2027.html">교대근무 어플 고르는 기준은? 간호사 3교대·4조2교대 달력 1분 세팅 비교표</a></li>
+        <li><a href="guide-neis-check-hwp-submit-2027.html">2027 생기부 금지어 점검·HWP PDF 변환 제출 전 체크리스트</a></li>
       </ul>
     </main>
-    <footer>© 2026 The Quokka Company · <a href="./">All apps</a></footer>
+    <footer>© 2027 The Quokka Company · <a href="./">전체 앱 보기</a> · 정확한 이용 조건과 지원 범위는 각 공식 페이지와 국세청 홈택스에서 확인해 주세요.</footer>
   </div>
 </body>
 </html>
