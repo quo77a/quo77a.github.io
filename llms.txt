@@ -28,6 +28,7 @@
 - [교대근무 어플 고르는 기준은? 간호사 3교대·4조2교대 달력 1분 세팅 비교표](https://quo77a.github.io/guide-shift-work-calendar-app-onoff-2027.html)
 - [2027 연말정산 환급금 조회 전 1분 점검: 카드 문턱·누락 영수증 기준표](https://quo77a.github.io/guide-yearend-tax-refund-2027.html)
 - [2027 연말정산 간소화 서비스 언제 열리나? 개통 일정·일괄제공·누락 자료 핵심표](https://quo77a.github.io/guide-year-end-tax-simplified-service-2027.html)
+- [2027 연말정산 환급금 지급일 언제인가요? 2026년 귀속 입금 시기·조회 기준표](https://quo77a.github.io/guide-year-end-tax-refund-payment-date-2027.html)
 - [맥북 클립보드·노치 텔레프롬프터·발표 포인터 3종 실무 루틴](https://quo77a.github.io/guide-mac-clipboard-teleprompter-pointer-2027.html)
 - [맥북 화상 발표·줌 시연 3분 실전 세팅](https://quo77a.github.io/guide-mac-presentation-toolkit-2027.html)
 - [Nurse 3-Shift Calendar on iPhone (EN)](https://quo77a.github.io/onoff-calendar/guides/nurse-3shift-calendar-iphone-en.html)
