@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수면 사이클 계산기, 몇 시간 자야 개운할까? 90분 주기 기준표와 취침 습관 체크리스트</title>
+  <meta name="description" content="수면 사이클 계산기 90분 주기 공식(입면 약 15분 포함)과 기상 시각별 권장 취침 시각 기준표, 교대근무자 현실 취침 루틴 체크리스트 및 Sleep Blocks 1분 세팅 가이드입니다.">
+  <meta property="article:modified_time" content="2027-01-01T20:35:00+09:00">
+  <link rel="canonical" href="https://quo77a.github.io/guide-sleep-cycle-calculator-2027.html">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .bluf-box{background:#f5f7ff;border-left:4px solid #3b5bdb;padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:1.02rem;line-height:1.6}
+    table{width:100%;border-collapse:collapse;margin:18px 0 28px;font-size:0.95rem}
+    th,td{border:1px solid #d7dde8;padding:11px 12px;text-align:left;vertical-align:top}
+    th{background:#f1f4f9;font-weight:700}
+    .meta-line{color:#5c6677;font-size:0.88rem;margin:6px 0 18px}
+    .note-box{background:#f8f9fa;border:1px solid #e2e8f0;padding:14px 16px;border-radius:8px;font-size:0.9rem;color:#4a5568;margin:24px 0}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "수면 사이클 계산기는 어떤 원리로 취침 시각을 구하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "일반적으로 한 수면 주기를 약 90분으로 가정하고, 누운 뒤 잠들기까지 걸리는 평균 입면 시간 약 15분을 더해 계산합니다. 예를 들어 5주기(7시간 30분)를 목표로 하면 기상 시각에서 7시간 45분 전을 취침 기준으로 잡습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "90분 주기 4회(6시간)와 5회(7시간 30분) 중 어느 쪽이 적당한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "성인 평균 권장 수면 시간은 개인차가 있으나 보통 5주기(7시간 30분)가 기본 기준으로 자주 활용됩니다. 일정상 짧은 수면이 불가피한 날에만 4주기(6시간)를 참고하고, 회복이 필요한 날에는 6주기(9시간)를 고려하는 편이 현실적입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "교대근무나 야근으로 취침 시각이 매일 달라져도 적용할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "가능합니다. OnOff 교대근무 달력으로 근무 전환일을 먼저 확인한 뒤, Sleep Blocks의 요일별 개별 시간 설정과 30분 여유 구간을 활용하면 일정이 바뀌는 주간에도 취침 약속을 유지하기 수월합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sleep Blocks는 수면 단계나 코골이를 직접 측정하는 앱인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. Sleep Blocks는 마이크, 동작 센서, 건강 앱을 쓰지 않는 취침 체크인 습관 앱입니다. 밤에 잠들기 버튼과 아침에 일어났어요 버튼을 누른 시각만 기록하며, iOS 26 이상 iPhone에서 시스템 알람(AlarmKit)을 지원합니다."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "90분 수면 사이클 계산 후 취침 습관까지 3단계로 정착하는 법",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "목표 기상 시각에서 90분 주기 역산하기",
+            "text": "일어나야 할 시각에서 7시간 45분(5주기 + 입면 15분) 또는 6시간 15분(4주기 + 입면 15분)을 빼 현실적인 취침 기준 시각을 정합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "30분 여유 구간과 시스템 알람 설정하기",
+            "text": "칼같은 시각에 부담을 느끼지 않도록 취침 뒤 30분 여유를 두고, 무음 모드에서도 울리는 시스템 알람을 준비합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "취침·기상 체크인 버튼으로 연속성 확인하기",
+            "text": "눕기 직전 잠들기 버튼으로 화면을 끄고, 아침에 일어났어요 버튼을 눌러 연속 기록을 유지합니다."
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sleep Blocks",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS 26.0 or later",
+        "url": "https://apps.apple.com/kr/app/id6829109669?pt=125030371&ct=guide-aeo-sleep-0101"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./">The Quokka Company</a>
+      <nav>
+        <a href="sleep-blocks/ko.html?ct=guide-aeo-sleep-0101">Sleep Blocks 도움말</a>
+        <a href="guide-shift-work-calendar-app-onoff-2027.html?ct=guide-aeo-onoff-sleep-0101">교대근무 달력 가이드</a>
+        <a href="onoff-calendar/ko.html?ct=guide-aeo-onoff-sleep-0101">OnOff 도움말</a>
+      </nav>
+    </header>
+    <main>
+      <div class="eyebrow">2027 AEO·SEO 수면·교대근무 가이드</div>
+      <h1>수면 사이클 계산기, 몇 시간 자야 개운할까? 90분 주기 기준표와 취침 습관 체크리스트</h1>
+      <div class="meta-line">최종 업데이트: 2027-01-01 KST · 작성: 더쿼카스튜디오</div>
+
+      <div class="bluf-box">
+        <strong>핵심 요약:</strong> 수면 사이클 계산은 <strong>기상 시각에서 90분 단위(4·5·6주기)와 입면 시간 약 15분을 빼는 공식</strong>입니다. 대표 기준은 5주기(7시간 45분 전 취침)이며, 숫자보다 매일 같은 취침 신호를 지키는 습관이 중요합니다.
+      </div>
+
+      <div class="actions">
+        <a class="button" href="https://apps.apple.com/kr/app/id6829109669?pt=125030371&amp;ct=guide-aeo-sleep-0101">App Store에서 Sleep Blocks 열기</a>
+        <a class="button secondary" href="sleep-blocks/guides/ko/shift-sleep-routine-guide.html?ct=guide-aeo-sleep-0101">야근 30분 블록 루틴 보기</a>
+        <a class="button secondary" href="guide-shift-work-calendar-app-onoff-2027.html?ct=guide-aeo-onoff-sleep-0101">교대근무 어플 기준표</a>
+      </div>
+
+      <h2>1. 기상 시각별 90분 수면 사이클 계산 기준표 (입면 15분 포함)</h2>
+      <p>아래 표는 <strong>1주기 90분 + 평균 입면 시간 15분</strong>을 반영한 참고 기준입니다. 실제 수면 주기는 개인 컨디션과 연령에 따라 80~110분 사이로 달라질 수 있습니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>목표 기상 시각</th>
+            <th>4주기 (6시간 15분 전)</th>
+            <th>5주기 권장 (7시간 45분 전)</th>
+            <th>6주기 회복 (9시간 15분 전)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>오전 06:00</strong></td>
+            <td>오후 11:45</td>
+            <td><strong>오후 10:15</strong></td>
+            <td>오후 08:45</td>
+          </tr>
+          <tr>
+            <td><strong>오전 06:30</strong></td>
+            <td>오전 12:15</td>
+            <td><strong>오후 10:45</strong></td>
+            <td>오후 09:15</td>
+          </tr>
+          <tr>
+            <td><strong>오전 07:00</strong></td>
+            <td>오전 12:45</td>
+            <td><strong>오후 11:15</strong></td>
+            <td>오후 09:45</td>
+          </tr>
+          <tr>
+            <td><strong>오전 07:30</strong></td>
+            <td>오전 01:15</td>
+            <td><strong>오후 11:45</strong></td>
+            <td>오후 10:15</td>
+          </tr>
+          <tr>
+            <td><strong>오전 08:00</strong></td>
+            <td>오전 01:45</td>
+            <td><strong>오전 12:15</strong></td>
+            <td>오후 10:45</td>
+          </tr>
+          <tr>
+            <td><strong>오전 09:00</strong></td>
+            <td>오전 02:45</td>
+            <td><strong>오전 01:15</strong></td>
+            <td>오후 11:45</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. 수면 측정 센서 앱 vs 취침 체크인 앱(Sleep Blocks) 비교표</h2>
+      <p>매번 그래프와 점수를 확인하다가 오히려 침대에서 휴대폰을 오래 본다면, 복잡한 측정 대신 단순한 취침 약속에 집중하는 방식이 더 잘 맞을 수 있습니다.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>비교 항목</th>
+            <th>일반 수면 센서·측정 앱</th>
+            <th>Sleep Blocks (iPhone · iOS 26+)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>핵심 목적</strong></td>
+            <td>움직임·소리로 추정 수면 단계 그래프 제공</td>
+            <td>밤 "잠들기" · 아침 "일어났어요" 두 번으로 취침 습관 블록 쌓기</td>
+          </tr>
+          <tr>
+            <td><strong>시간 오차 허용</strong></td>
+            <td>기상 시간대 탐색 또는 알림 중심</td>
+            <td>취침·기상 시각 뒤 30분 여유 구간 내 체크인 인정</td>
+          </tr>
+          <tr>
+            <td><strong>알람 동작 방식</strong></td>
+            <td>백그라운드 실행 상태에 영향받을 수 있음</td>
+            <td>iPhone 시스템 알람(AlarmKit)으로 앱 종료·무음 모드에서도 울림</td>
+          </tr>
+          <tr>
+            <td><strong>야근·주말 유연성</strong></td>
+            <td>연속 목표가 깨지기 쉬움</td>
+            <td>요일별 다른 시간 설정 + Pro "쉬는 밤" 월 4회 지정으로 연속 기록 유지</td>
+          </tr>
+          <tr>
+            <td><strong>권한·개인정보</strong></td>
+            <td>마이크·동작 센서·건강 데이터 권한 요청 많음</td>
+            <td>마이크·동작 센서·위치·건강 앱 미접근, 계정·광고·추적 없음</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. 계산한 취침 시각을 실제로 지키는 3단계 체크리스트</h2>
+      <ol>
+        <li><strong>평균 취침 시각보다 30분만 앞당기기:</strong> 새벽 1시에 자던 사람이 갑자기 오후 10시 30분 목표를 세우면 며칠 만에 포기하기 쉽습니다. 먼저 5주기 기준에 가깝게 30분씩 당겨 보세요.</li>
+        <li><strong>"잠들기" 체크인을 화면 끄기 스위치로 쓰기:</strong> 침대에 눕기 전 휴대폰을 내려놓는 신호로 버튼 한 번을 누르면 릴스·쇼츠를 끊는 기준선이 분명해집니다.</li>
+        <li><strong>교대근무 주간에는 달력부터 먼저 고정하기:</strong> 주간·야간 전환이 있는 직종이라면 <a href="guide-shift-work-calendar-app-onoff-2027.html?ct=guide-aeo-onoff-sleep-0101">OnOff 교대근무 달력</a>으로 패턴을 잡고, 주말과 야근일은 "요일마다 다르게" 옵션으로 숨통을 남겨 두세요.</li>
+      </ol>
+
+      <h2>4. 자주 묻는 질문 (FAQ)</h2>
+      <p><strong>Q. 수면 사이클 계산기는 어떤 원리로 취침 시각을 구하나요?</strong><br>평균 수면 주기 90분과 잠들기까지 걸리는 약 15분을 합산해 목표 기상 시각에서 역산합니다. 예를 들어 오전 7시 기상 기준 5주기(7시간 45분 전)는 오후 11시 15분입니다.</p>
+      <p><strong>Q. 90분 주기 4회와 5회 중 어느 쪽이 적당한가요?</strong><br>일상에서는 보통 5주기(7시간 30분 수면)를 기본 기준으로 잡습니다. 야근 등으로 시간이 부족한 날에만 4주기(6시간)를 참고해 보세요.</p>
+      <p><strong>Q. Sleep Blocks는 수면 시간이나 코골이를 직접 측정하나요?</strong><br>아니요. 밤에 "잠들기", 아침에 "일어났어요" 두 버튼을 누른 시각만 기록하며 마이크나 동작 센서, 건강 앱을 사용하지 않습니다.</p>
+      <p><strong>Q. Pro 구매 방식과 최신 가격은 어디서 확인하나요?</strong><br>Pro는 구독이 아닌 일회성 구매이며 지원 OS는 iOS 26 이상입니다. 정확한 지역별 금액과 상세 조건은 <a href="https://apps.apple.com/kr/app/id6829109669?pt=125030371&amp;ct=guide-aeo-sleep-0101">App Store 공식 페이지</a>에서 확인해 주세요.</p>
+
+      <div class="note-box">
+        안내: 본 가이드는 일반적인 수면 주기 참고 공식과 취침 체크인 습관 정리 목적이며, 의학적 수면 측정·진단·치료를 대체하지 않습니다. 수면 장애나 만성 피로가 지속되면 전문 의료진과 상담하세요.
+      </div>
+    </main>
+    <footer>© 2027 The Quokka Company · <a href="./">지원 홈</a> · <a href="sleep-blocks/ko.html?ct=guide-aeo-sleep-0101">Sleep Blocks 도움말</a> · <a href="guide-shift-work-calendar-app-onoff-2027.html?ct=guide-aeo-onoff-sleep-0101">교대근무 달력 가이드</a></footer>
+  </div>
+</body>
+</html>

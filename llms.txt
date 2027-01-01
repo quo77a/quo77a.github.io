@@ -18,7 +18,7 @@
 ## iOS & Study Hubs (quo77a.github.io)
 - [QuokkaMemo (쿼카암기)](https://quo77a.github.io/quokkamemo/?ct=llms-qm-0101): Free 7-day spaced-repetition quiz hub for Korean public-enterprise mechanical, industrial safety, and SQL exams.
 - [OnOff Rotation Shift Calendar](https://quo77a.github.io/onoff-calendar/?ct=llms-onoff-0101): iPhone calendar app for nurse 3-shift and rotating shift workers.
-- [SleepBlocks](https://quo77a.github.io/sleep-blocks/?ct=llms-sleep-0101): Sleep cycle planner and gentle wake guide.
+- [SleepBlocks](https://quo77a.github.io/sleep-blocks/?ct=llms-sleep-0101): Bedtime check-in habit app with 30-minute windows and iPhone AlarmKit wake-up alarm (iOS 26+).
 
 ## SEO & AEO Guides (quo77a.github.io)
 - [한글파일 PDF 변환 설치 없이 하는 법: 표·글꼴 깨짐 해결 기준표](https://quo77a.github.io/guide-hwp-pdf-convert-broken-fix-2027.html)
@@ -26,6 +26,7 @@
 - [2027 생기부 금지어 점검·HWP PDF 변환 제출 전 체크리스트](https://quo77a.github.io/guide-neis-check-hwp-submit-2027.html)
 - [NEIS 생기부 바이트 계산 & 이용권 체크리스트](https://quo77a.github.io/guide-neis-season-pass-checklist.html)
 - [교대근무 어플 고르는 기준은? 간호사 3교대·4조2교대 달력 1분 세팅 비교표](https://quo77a.github.io/guide-shift-work-calendar-app-onoff-2027.html)
+- [수면 사이클 계산기, 몇 시간 자야 개운할까? 90분 주기 기준표와 취침 습관 체크리스트](https://quo77a.github.io/guide-sleep-cycle-calculator-2027.html)
 - [2027 연말정산 환급금 조회 전 1분 점검: 카드 문턱·누락 영수증 기준표](https://quo77a.github.io/guide-yearend-tax-refund-2027.html)
 - [2027 연말정산 간소화 서비스 언제 열리나? 개통 일정·일괄제공·누락 자료 핵심표](https://quo77a.github.io/guide-year-end-tax-simplified-service-2027.html)
 - [2027 연말정산 환급금 지급일 언제인가요? 2026년 귀속 입금 시기·조회 기준표](https://quo77a.github.io/guide-year-end-tax-refund-payment-date-2027.html)
