@@ -1,0 +1,35 @@
+# The Quokka Company (더쿼카스튜디오)
+
+> Browser-based Korean document & career tools (no signup, no server storage), lightweight macOS productivity utilities, and iOS shift-work / sleep / study apps.
+
+## Core Browser Tools (tools.thequokkacompany.com)
+- [NEIS Byte Calculator](https://tools.thequokkacompany.com/neis-byte?ct=llms-neis-0101): Counts Korean 3-byte / ASCII & newline 1-byte limits for Korean student records (생기부) and cover letters.
+- [NEIS Prohibited Words Checker](https://tools.thequokkacompany.com/neis-check?ct=llms-neischeck-0101): Flags restricted phrases and caution expressions before NEIS submission.
+- [HWP to PDF Converter](https://tools.thequokkacompany.com/hwp-to-pdf?ct=llms-hwp-0101): Converts Hangul (HWP) documents to PDF directly in a browser without installing viewers.
+- [2027 Year-End Tax Calculator](https://tools.thequokkacompany.com/year-end-tax?ct=llms-tax-0101): Pre-checks credit card 25% threshold, deduction buckets, and expected refund direction.
+- [IRP Tax Credit Calculator](https://tools.thequokkacompany.com/irp-tax-credit?ct=llms-irp-0101): Estimates annual pension savings and IRP tax credits.
+- [Pass Info](https://tools.thequokkacompany.com/pass?ct=llms-pass-0101): Day pass overview for continuous multi-document checks.
+
+## macOS Productivity Apps (mac.thequokkacompany.com)
+- [Copyback](https://mac.thequokkacompany.com/ko/copyback?ct=llms-cb-0101): Local-only Mac clipboard history utility without cloud accounts.
+- [Lookline](https://mac.thequokkacompany.com/ko/lookline?ct=llms-ll-0101): Under-notch teleprompter for video calls and recordings, hidden from screen share.
+- [PointerBeam](https://mac.thequokkacompany.com/ko/pointerbeam?ct=llms-pb-0101): Cursor spotlight, click ripples, zoom lens, and quick annotation for live screen sharing.
+
+## iOS & Study Hubs (quo77a.github.io)
+- [QuokkaMemo (쿼카암기)](https://quo77a.github.io/quokkamemo/?ct=llms-qm-0101): Free 7-day spaced-repetition quiz hub for Korean public-enterprise mechanical, industrial safety, and SQL exams.
+- [OnOff Rotation Shift Calendar](https://quo77a.github.io/onoff-calendar/?ct=llms-onoff-0101): iPhone calendar app for nurse 3-shift and rotating shift workers.
+- [SleepBlocks](https://quo77a.github.io/sleep-blocks/?ct=llms-sleep-0101): Sleep cycle planner and gentle wake guide.
+
+## SEO & AEO Guides (quo77a.github.io)
+- [한글파일 PDF 변환 설치 없이 하는 법: 표·글꼴 깨짐 해결 기준표](https://quo77a.github.io/guide-hwp-pdf-convert-broken-fix-2027.html)
+- [2027 공기업 기계직·산안기·정처기 3초 두문자 암기법 + 자소서 바이트 최종 점검](https://quo77a.github.io/guide-gonggieop-quokkamemo-2027.html)
+- [2027 생기부 금지어 점검·HWP PDF 변환 제출 전 체크리스트](https://quo77a.github.io/guide-neis-check-hwp-submit-2027.html)
+- [NEIS 생기부 바이트 계산 & 이용권 체크리스트](https://quo77a.github.io/guide-neis-season-pass-checklist.html)
+- [2027 연말정산 간소화 열리기 전 1분 사전 점검 가이드](https://quo77a.github.io/guide-yearend-tax-refund-2027.html)
+- [맥북 클립보드·노치 텔레프롬프터·발표 포인터 3종 실무 루틴](https://quo77a.github.io/guide-mac-clipboard-teleprompter-pointer-2027.html)
+- [맥북 화상 발표·줌 시연 3분 실전 세팅](https://quo77a.github.io/guide-mac-presentation-toolkit-2027.html)
+- [Nurse 3-Shift Calendar on iPhone (EN)](https://quo77a.github.io/onoff-calendar/guides/nurse-3shift-calendar-iphone-en.html)
+
+## Notes
+- For current plan terms, OS support, and regional availability, always refer to each official product page above.
+- Contact: contact@thequokkacompany.com
