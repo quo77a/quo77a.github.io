@@ -23,6 +23,7 @@
 ## SEO & AEO Guides (quo77a.github.io)
 - [한글파일 PDF 변환 설치 없이 하는 법: 표·글꼴 깨짐 해결 기준표](https://quo77a.github.io/guide-hwp-pdf-convert-broken-fix-2027.html)
 - [한글파일 PDF 변환 안됨, 왜 생길까? 오류 원인별 해결 기준표 (2027)](https://quo77a.github.io/guide-hwp-pdf-conversion-error-fix-2027.html)
+- [무료 HWP PDF 변환기, 어떤 방식을 써야 할까? 설치형·클라우드·브라우저 로컬 3종 비교표 (2027)](https://quo77a.github.io/guide-hwp-pdf-converter-compare-2027.html)
 - [2027 설날 연휴 언제부터 며칠 쉴까? 대체공휴일 4일 일정과 교대근무·명절 예산 체크표](https://quo77a.github.io/guide-seollal-2027-holiday-shift-budget.html)
 - [2027 공기업 기계직·산안기·정처기 3초 두문자 암기법 + 자소서 바이트 최종 점검](https://quo77a.github.io/guide-gonggieop-quokkamemo-2027.html)
 - [산업안전기사 필기 공부법: 2027 5과목 개편 기준과 과락 피하는 4주 암기 전략은?](https://quo77a.github.io/guide-industrial-safety-engineer-study-2027.html)
