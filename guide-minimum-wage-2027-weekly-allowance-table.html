@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 최저임금 월급 얼마일까? 10,700원 주휴수당 계산표·엑셀 공식</title>
+  <meta name="description" content="2027년 1월 1일 적용 최저임금 시급 10,700원(주 40시간·월 209시간 세전 2,236,300원)과 2026년 10,320원 대비 비교표, 주 14~40시간 주휴수당 계산표, 엑셀 IF·MIN 수식 및 야간·연장 가산 기준 정리입니다.">
+  <meta property="article:modified_time" content="2027-01-02T20:32:00+09:00">
+  <link rel="canonical" href="https://quo77a.github.io/guide-minimum-wage-2027-weekly-allowance-table.html">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .bluf-box{background:#f5f7ff;border-left:4px solid #3b5bdb;padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:1.02rem;line-height:1.6}
+    table{width:100%;border-collapse:collapse;margin:18px 0 28px;font-size:0.93rem}
+    th,td{border:1px solid #d7dde8;padding:10px 11px;text-align:left;vertical-align:top}
+    td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+    th{background:#f1f4f9;font-weight:700}
+    .meta-line{color:#5c6677;font-size:0.88rem;margin:6px 0 18px}
+    .note-box{background:#fff8eb;border:1px solid #f0d7a7;padding:14px 16px;border-radius:10px;margin:18px 0 26px;font-size:0.93rem;line-height:1.6}
+    .table-wrap{overflow-x:auto}
+    code{background:#f1f4f9;padding:2px 6px;border-radius:4px;font-size:0.9em}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "2027년 최저임금 시급과 월 209시간 세전 월급은 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2027년 1월 1일부터 적용되는 최저임금 시급은 10,700원(최저임금위원회 2026.7.14 의결·2026.8.5 고시)으로 2026년 10,320원보다 380원(3.68%) 올랐습니다. 주 40시간·월 209시간 기준 세전 월급은 2,236,300원(연 26,835,600원)으로 2026년 대비 월 79,420원 증가했습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "주휴수당은 몇 시간부터 발생하고 어떻게 계산하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "한 주(월~일) 소정근로시간이 15시간 이상이고 개근하면 (주 근로시간 ÷ 5, 최대 8시간) × 시급을 주휴수당으로 받습니다. 예를 들어 주 20시간 근무 시 2027년 최저시급 10,700원 기준 주휴수당은 4시간 × 10,700원 = 42,800원입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "엑셀에서 주휴수당을 자동 계산하는 수식은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "B2 셀에 주 근로시간, C2 셀에 시급이 있다면 =IF(B2>=15,MIN(B2/5,8)*C2,0) 수식을 입력하면 됩니다. 주 14시간은 0원, 주 20시간(10,700원)은 42,800원, 주 40시간(10,700원)은 85,600원이 자동 계산됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "야간수당과 연장수당은 모든 사업장에서 붙나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "상시 근로자 5명 이상 사업장에서는 밤 10시~아침 6시 야간근로와 하루 8시간·주 40시간 초과 연장근로에 시급의 50%를 가산합니다(근로기준법 제56조). 상시 4명 이하 사업장에는 시행령 별표1에 따라 가산 의무가 없습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "여러 명의 알바 근무표 엑셀에서 월급을 한 번에 계산할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "더쿼카스튜디오 알바 월급·주휴수당 계산기에 이름, 날짜, 출근 시각, 퇴근 시각, 휴게(분) 열이 있는 xlsx 또는 csv 파일을 올리면 브라우저 안에서 사람별 주휴·야간·연장수당을 합산해 계산합니다. 파일은 서버로 전송되지 않습니다."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "2027년 알바 월급·주휴수당·야간수당을 1분 안에 계산하는 3단계",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "적용 연도(2026·2027)와 사업장 규모 선택",
+            "text": "알바 월급·주휴수당 계산기에서 2027년 최저시급(10,700원) 또는 약정 시급을 고르고, 상시 근로자 5명 이상·미만 여부를 선택합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "근무표 엑셀(xlsx·csv) 업로드",
+            "text": "이름, 날짜, 출근·퇴근 시각, 휴게(분) 열이 담긴 근무표를 브라우저에 끌어다 놓습니다. 자정 넘어 퇴근하는 야간 근무도 자동 인식합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "사람별 주휴·야간·연장수당 및 월 세전 합계 점검",
+            "text": "주 15시간 이상 개근 여부를 기준으로 주휴수당과 가산수당이 반영된 사람별 급여표를 확인하고, 결근 주가 있다면 해당 주를 제외해 다시 확인합니다."
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "알바 월급·주휴수당 계산기 2026·2027",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web Browser",
+        "url": "https://tools.thequokkacompany.com/part-time-pay?ct=guide-aeo-minwage-0102",
+        "description": "근무표 xlsx·csv 파일로 여러 명의 주휴수당과 야간·연장수당을 브라우저 안에서 계산하는 무료 웹 도구"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <header><a class="brand" href="/">The Quokka Company</a></header>
+    <main>
+      <div class="eyebrow">2027 최저임금·주휴수당 AEO 가이드</div>
+      <h1>2027 최저임금 월급 얼마일까? 10,700원 주휴수당 계산표·엑셀 공식</h1>
+      <p class="meta-line">업데이트: <time datetime="2027-01-02">2027-01-02</time> (KST) · 기준: 고용노동부 고시 제2025-47호(2026년) · 최저임금위원회 의결 및 고시(2027년 1월 1일 적용)</p>
+
+      <div class="bluf-box">
+        <strong>핵심 즉답:</strong> 2027년 최저임금은 시급 <strong>10,700원</strong>(2026년 대비 +380원, +3.68%), 주 40시간·월 209시간 기준 세전 월급 <strong>2,236,300원</strong>(연 26,835,600원)입니다. 주 15시간 이상 개근하면 주휴수당 <code>(주 근로시간 ÷ 5, 최대 8시간) × 시급</code>이 추가됩니다.
+      </div>
+
+      <p>매년 1월 급여 계약서나 알바 근무표를 다시 맞출 때는 시급 인상분뿐 아니라 주휴수당 발생 기준(주 15시간), 사업장 규모별 야간·연장 가산 여부(5명 이상/미만)를 함께 점검해야 누락이나 과다 지급이 생기지 않습니다. 아래 표는 2026년과 2027년 공식 최저시급을 기준으로 주 14시간부터 40시간까지 한눈에 비교한 기준표입니다.</p>
+
+      <h2>1. 2026년 vs 2027년 최저임금 핵심 요약표</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th class="num">2026년</th>
+              <th class="num">2027년 (1/1 적용)</th>
+              <th class="num">전년 대비 차이</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>시간급 (시급)</td>
+              <td class="num">10,320원</td>
+              <td class="num">10,700원</td>
+              <td class="num">+380원 (+3.68%)</td>
+            </tr>
+            <tr>
+              <td>일급 (8시간 기준)</td>
+              <td class="num">82,560원</td>
+              <td class="num">85,600원</td>
+              <td class="num">+3,040원</td>
+            </tr>
+            <tr>
+              <td>주급 (주 40시간 + 주휴 8시간)</td>
+              <td class="num">495,360원</td>
+              <td class="num">513,600원</td>
+              <td class="num">+18,240원</td>
+            </tr>
+            <tr>
+              <td>세전 월급 (월 209시간 기준)</td>
+              <td class="num">2,156,880원</td>
+              <td class="num">2,236,300원</td>
+              <td class="num">+79,420원</td>
+            </tr>
+            <tr>
+              <td>세전 연봉 환산 (12개월 기준)</td>
+              <td class="num">25,882,560원</td>
+              <td class="num">26,835,600원</td>
+              <td class="num">+953,040원</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. 주 근로시간별 2027년 주휴수당·월 환산 기준표 (시급 10,700원)</h2>
+      <p>한 주(월~일) 소정근로시간이 15시간 이상이고 개근하면 주휴수당이 발생합니다. 월 환산은 평균 주수 <code>4.345주</code>를 곱한 참고치이며, 주 40시간은 통상 기준인 <code>209시간</code>으로 표기했습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>주 근로시간</th>
+              <th class="num">주휴시간</th>
+              <th class="num">2027 주휴수당</th>
+              <th class="num">2027 주급 합계</th>
+              <th class="num">2026 월 환산</th>
+              <th class="num">2027 월 환산</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>주 14시간 (미발생)</td>
+              <td class="num">0시간</td>
+              <td class="num">0원</td>
+              <td class="num">149,800원</td>
+              <td class="num">627,456원</td>
+              <td class="num">650,560원</td>
+            </tr>
+            <tr>
+              <td>주 15시간</td>
+              <td class="num">3시간</td>
+              <td class="num">32,100원</td>
+              <td class="num">192,600원</td>
+              <td class="num">807,024원</td>
+              <td class="num">836,740원</td>
+            </tr>
+            <tr>
+              <td>주 20시간</td>
+              <td class="num">4시간</td>
+              <td class="num">42,800원</td>
+              <td class="num">256,800원</td>
+              <td class="num">1,076,376원</td>
+              <td class="num">1,116,010원</td>
+            </tr>
+            <tr>
+              <td>주 25시간</td>
+              <td class="num">5시간</td>
+              <td class="num">53,500원</td>
+              <td class="num">321,000원</td>
+              <td class="num">1,344,696원</td>
+              <td class="num">1,394,210원</td>
+            </tr>
+            <tr>
+              <td>주 30시간</td>
+              <td class="num">6시간</td>
+              <td class="num">64,200원</td>
+              <td class="num">385,200원</td>
+              <td class="num">1,614,048원</td>
+              <td class="num">1,673,480원</td>
+            </tr>
+            <tr>
+              <td>주 35시간</td>
+              <td class="num">7시간</td>
+              <td class="num">74,900원</td>
+              <td class="num">449,400원</td>
+              <td class="num">1,883,400원</td>
+              <td class="num">1,952,750원</td>
+            </tr>
+            <tr>
+              <td>주 40시간 (209시간)</td>
+              <td class="num">8시간</td>
+              <td class="num">85,600원</td>
+              <td class="num">513,600원</td>
+              <td class="num">2,156,880원</td>
+              <td class="num">2,236,300원</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. 엑셀 주휴수당 공식과 야간·연장 가산 체크 기준</h2>
+      <ul>
+        <li><strong>엑셀 주휴수당 수식:</strong> <code>B2</code>에 그 주 근로시간, <code>C2</code>에 시급을 두고 <code>=IF(B2&gt;=15,MIN(B2/5,8)*C2,0)</code>를 입력합니다.</li>
+        <li><strong>야간·연장수당(근로기준법 제56조):</strong> 상시 근로자 <strong>5명 이상</strong> 사업장은 밤 10시~아침 6시 야간근로와 하루 8시간·주 40시간 초과 연장근로에 시급의 50%를 가산합니다.</li>
+        <li><strong>5명 미만 사업장(시행령 별표1):</strong> 연장·야간 가산 의무가 적용되지 않으므로 기본 시급 기준으로 계산합니다. 다만 주휴수당은 5명 미만 사업장에도 주 15시간 이상 개근 시 동일하게 발생합니다.</li>
+      </ul>
+
+      <div class="note-box">
+        <strong>계산 시 주의할 점:</strong> 주휴수당은 약속한 소정근로시간을 개근한 주에 발생합니다. 결근한 주가 있다면 해당 주를 제외하고 계산해야 합니다. 또한 세후 실수령액은 4대보험(국민연금 5.0%, 건강보험 3.595% 등) 또는 3.3% 원천징수 여부에 따라 달라집니다.
+      </div>
+
+      <h2>4. 근무표 엑셀로 여러 명 급여 한 번에 계산하기</h2>
+      <p>알바생이 여러 명일 때 한 명씩 계산기에 입력하면 야간 시간대나 자정 넘김 퇴근에서 실수가 잦습니다. 아래 무료 웹 도구에 <code>이름 · 날짜 · 출근 · 퇴근 · 휴게(분)</code> 열이 담긴 xlsx 또는 csv 근무표를 올리면 브라우저 안에서만 계산해 결과를 보여줍니다(파일 서버 전송 없음).</p>
+
+      <div class="actions">
+        <a class="button" href="https://tools.thequokkacompany.com/part-time-pay?ct=guide-aeo-minwage-0102">알바 월급·주휴수당 계산기 열기</a>
+        <a class="button" href="https://tools.thequokkacompany.com/salary-2027?ct=guide-aeo-salary-mw-0102">2027 연봉 실수령액 계산기</a>
+        <a class="button" href="https://tools.thequokkacompany.com/severance-pay?ct=guide-aeo-sev-mw-0102">퇴직금 계산기</a>
+        <a class="button" href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-mw-0102">바로도구 이용권 안내</a>
+      </div>
+
+      <h2>관련 가이드 더 보기</h2>
+      <ul>
+        <li><a href="guide-salary-2027-net-pay-table.html">2027 연봉 실수령액 얼마일까? 국민연금 10%·4대보험 요율표와 2026 대비 비교표</a></li>
+        <li><a href="guide-year-end-tax-simplified-service-2027.html">2027 연말정산 간소화 서비스 언제 열리나? 개통 일정·일괄제공·누락 자료 핵심표</a></li>
+        <li><a href="guide-shift-work-app-recommendation-2027.html">교대 근무 어플 추천 고르는 기준은? 유형별 비교표와 직종별 선택 체크리스트 (2027)</a></li>
+        <li><a href="guide-seollal-2027-holiday-shift-budget.html">2027 설날 연휴 언제부터 며칠 쉴까? 대체공휴일 4일 일정과 교대근무·명절 예산 체크표</a></li>
+      </ul>
+
+      <h2>자주 묻는 질문 (FAQ)</h2>
+      <h3>2027년 최저임금 시급과 월 209시간 세전 월급은 얼마인가요?</h3>
+      <p>2027년 1월 1일부터 시급 10,700원이 적용됩니다. 주 40시간·월 209시간 기준 세전 월급은 2,236,300원으로 2026년 2,156,880원보다 월 79,420원 올랐습니다.</p>
+      <h3>주 14시간 일하면 주휴수당이 없나요?</h3>
+      <p>네. 주 소정근로시간이 15시간 미만이면 법정 주휴수당 발생 대상이 아닙니다. 주 15시간 이상이고 개근해야 주휴수당이 발생합니다.</p>
+      <h3>상시 5명 미만 매장에서도 주휴수당은 줘야 하나요?</h3>
+      <p>네. 주휴수당은 사업장 규모와 무관하게 주 15시간 이상 개근 시 발생합니다. 5명 미만 사업장에서 제외되는 것은 연장·야간·휴일근로 50% 가산수당입니다.</p>
+      <h3>인원 제한 없이 근무표 급여를 계산하려면 어떻게 하나요?</h3>
+      <p>무료 이용 범위와 여러 명 일괄 계산용 이용권 조건은 <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-mw-0102">공식 이용권 안내 페이지</a>에서 확인하실 수 있습니다. 모든 근무표 파일은 브라우저 안에서만 처리됩니다.</p>
+    </main>
+    <footer>© 2027 The Quokka Company · <a href="/">지원 홈</a> · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a></footer>
+  </div>
+</body>
+</html>
