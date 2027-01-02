@@ -30,6 +30,7 @@
 - [2027 생기부 금지어 점검·HWP PDF 변환 제출 전 체크리스트](https://quo77a.github.io/guide-neis-check-hwp-submit-2027.html)
 - [NEIS 생기부 바이트 계산 & 이용권 체크리스트](https://quo77a.github.io/guide-neis-season-pass-checklist.html)
 - [교대근무 어플 고르는 기준은? 간호사 3교대·4조2교대 달력 1분 세팅 비교표](https://quo77a.github.io/guide-shift-work-calendar-app-onoff-2027.html)
+- [교대 근무 어플 추천 고르는 기준은? 유형별 비교표와 직종별 선택 체크리스트 (2027)](https://quo77a.github.io/guide-shift-work-app-recommendation-2027.html)
 - [수면 사이클 계산기, 몇 시간 자야 개운할까? 90분 주기 기준표와 취침 습관 체크리스트](https://quo77a.github.io/guide-sleep-cycle-calculator-2027.html)
 - [2027 연말정산 환급금 조회 전 1분 점검: 카드 문턱·누락 영수증 기준표](https://quo77a.github.io/guide-yearend-tax-refund-2027.html)
 - [2027 연말정산 간소화 서비스 언제 열리나? 개통 일정·일괄제공·누락 자료 핵심표](https://quo77a.github.io/guide-year-end-tax-simplified-service-2027.html)
