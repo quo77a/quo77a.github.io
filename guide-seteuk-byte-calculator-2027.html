@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>세특 바이트 계산기, 엔터는 1바이트일까 2바이트일까? 2026 영역별 한도표·엑셀 공식 (2027)</title>
+  <meta name="description" content="2026학년도 학교생활기록부 기재요령(고등학교 208쪽, 중학교 162쪽) 기준 세특 바이트 계산기 공식, 한글 3바이트·영문·공백·엔터 1바이트 규정, 영역별 최대 글자 수·바이트 전체 표, 엑셀 LENB 함수 직접 계산법입니다.">
+  <meta property="article:modified_time" content="2027-01-02T16:35:00+09:00">
+  <link rel="canonical" href="https://quo77a.github.io/guide-seteuk-byte-calculator-2027.html">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .bluf-box{background:#f5f7ff;border-left:4px solid #3b5bdb;padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:1.02rem;line-height:1.6}
+    table{width:100%;border-collapse:collapse;margin:18px 0 28px;font-size:0.95rem}
+    th,td{border:1px solid #d7dde8;padding:11px 12px;text-align:left;vertical-align:top}
+    th{background:#f1f4f9;font-weight:700}
+    code{background:#f1f4f9;padding:2px 6px;border-radius:4px;font-size:0.92em}
+    .meta-line{color:#5c6677;font-size:0.88rem;margin:6px 0 18px}
+    .note-box{background:#fff8eb;border:1px solid #f0d7a7;padding:14px 16px;border-radius:10px;margin:18px 0 26px;font-size:0.93rem;line-height:1.6}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "세특 바이트 계산기에서 엔터(줄바꿈)는 1바이트인가요, 2바이트인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026학년도 학교생활기록부 기재요령(고등학교 208쪽, 중학교 162쪽) 기준 한글 1자는 3바이트, 영문·숫자·띄어쓰기·엔터(Enter)는 모두 1바이트로 계산됩니다. 엔터를 2바이트로 세는 사이트와 결과가 다를 수 있으니 기재요령 기준을 먼저 확인하세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "교과 세특과 행동특성 및 종합의견의 최대 바이트 한도는 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026학년도 기준 교과 세특(과목별)과 자율·동아리·진로활동은 각각 1,500바이트(한글 500자)이고, 행동특성 및 종합의견은 900바이트(한글 300자), 봉사활동 실적(실적별)은 150바이트(한글 50자)입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "엑셀에서 나이스 바이트를 직접 계산하는 함수는 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "글이 B2 칸에 있을 때 =LENB(B2)*2-LEN(B2) 수식을 쓰면 한글 3바이트, 영문·숫자·공백·엔터 1바이트로 계산됩니다. 먼저 한글 한 글자만 넣어 3이 나오는지 확인해야 하며, 1이 나오면 해당 엑셀 환경에서는 이 식을 사용할 수 없습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "반 전체 세특 엑셀 파일을 올리면 학생 문장이 서버에 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 바로도구 나이스 바이트 계산기는 xlsx·csv 파일과 입력 문장을 사용자의 브라우저 안에서만 읽고 계산합니다. 외부 서버로 전송하거나 저장하지 않으며 회원가입 없이 바로 사용할 수 있습니다."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "반 전체 세특·행특 바이트 초과를 1분 안에 끝내는 점검 3단계",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "영역별 한도 선택 및 초안 입력",
+            "text": "나이스 바이트 계산기에서 교과 세특(1,500B), 행특(900B), 봉사활동(150B) 등 입력할 영역을 고르고 글 하나를 붙여 넣거나 반 전체 xlsx·csv 파일을 올립니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "초과 학생 선별 및 줄바꿈 정리",
+            "text": "한도를 넘은 학생 행만 골라 연속 공백과 불필요한 빈 줄을 먼저 제거하고, 반복 어미를 간결하게 줄여 기준 바이트 안으로 맞춥니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "기재요령 금지어 교차 점검",
+            "text": "문장 수정을 마친 뒤 생기부 금지어 검사기에서 어학시험·교외 수상·대학명 등 제한 표현이 남지 않았는지 확인하고 마감합니다."
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "바로도구 나이스 바이트 계산기",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "url": "https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-seteuk-0102"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./">The Quokka Company</a>
+      <nav>
+        <a href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-seteuk-0102">바이트 계산기</a>
+        <a href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-seteuk-0102">금지어 검사</a>
+        <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-seteuk-0102">이용권 안내</a>
+      </nav>
+    </header>
+    <main>
+      <div class="eyebrow">2027 나이스(NEIS) 세특·행특 바이트 계산 AEO 가이드</div>
+      <h1>세특 바이트 계산기, 엔터는 1바이트일까 2바이트일까? 2026 영역별 한도표·엑셀 공식 (2027)</h1>
+      <p class="meta-line">업데이트: <time datetime="2027-01-02T16:35:00+09:00">2027년 1월 2일</time> · 기준: 2026학년도 학교생활기록부 기재요령(고 208쪽, 중 162쪽) · 처리 방식: 브라우저 로컬(서버 미전송)</p>
+
+      <div class="bluf-box">
+        <strong>한 줄 핵심 결론:</strong> 2026 기재요령 기준 <strong>한글 1자는 3바이트, 영문·숫자·공백·엔터는 1바이트</strong>이며 교과 세특은 1,500바이트(500자), 행특은 900바이트(300자)가 한도입니다.
+      </div>
+
+      <p>같은 세특 문장을 붙여 넣었는데 계산기 사이트마다 바이트 숫자가 다르게 뜨는 경우가 많습니다. 대부분 엔터(줄바꿈)를 1바이트가 아닌 2바이트로 계산하기 때문입니다. 아래 두 표로 2026학년도 기재요령 기준 영역별 한도와 엑셀 직접 계산 공식을 바로 확인하세요.</p>
+
+      <div class="actions">
+        <a class="button" href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-seteuk-0102">나이스 바이트 계산기 열기</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-seteuk-0102">생기부 금지어 검사</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-seteuk-0102">반 전체 이용권 안내</a>
+      </div>
+
+      <h2>1. 2026학년도 생기부 영역별 최대 바이트·글자 수 기준표</h2>
+      <p>한글 기준 최대 글자 수와 나이스(NEIS) 입력 제한 바이트를 영역별로 정리했습니다. 실제 입력 전 소속 학교급과 최신 기재요령을 함께 대조하세요.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>입력 영역</th>
+            <th>최대 바이트</th>
+            <th>한글 기준 글자 수</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>교과 세특(과목별)</strong></td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td>공통과목 1·2 합산 세특</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td>개인별 세특</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td>자율·자치활동</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td>동아리활동</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td><strong>진로활동</strong></td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td><strong>행동특성 및 종합의견</strong></td>
+            <td>900 바이트</td>
+            <td>300자</td>
+          </tr>
+          <tr>
+            <td>봉사활동 실적(실적별)</td>
+            <td>150 바이트</td>
+            <td>50자</td>
+          </tr>
+          <tr>
+            <td>독서활동(공통)</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+          <tr>
+            <td>독서활동(과목별)</td>
+            <td>750 바이트</td>
+            <td>250자</td>
+          </tr>
+          <tr>
+            <td>자유학기활동(중학교)</td>
+            <td>3,000 바이트</td>
+            <td>1,000자</td>
+          </tr>
+          <tr>
+            <td>출결 특기사항</td>
+            <td>1,500 바이트</td>
+            <td>500자</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. 엑셀 함수로 나이스 바이트 직접 계산하는 공식표</h2>
+      <p>문장이 <code>B2</code> 셀에 있다고 가정했을 때 엑셀에서 바로 복사해 쓸 수 있는 식입니다. 적용 전에 먼저 한글 한 글자만 넣어 결과가 <code>3</code>인지 확인하세요.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>확인 목적</th>
+            <th>엑셀 수식 (B2 기준)</th>
+            <th>주의 사항</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>나이스 바이트 계산</strong></td>
+            <td><code>=LENB(B2)*2-LEN(B2)</code></td>
+            <td>한글 1자를 넣어 3이 나오는지 먼저 테스트하세요. 1이 나오면 해당 엑셀 환경에서는 이 식이 맞지 않습니다.</td>
+          </tr>
+          <tr>
+            <td><strong>한도 초과 여부 판별</strong></td>
+            <td><code>=IF(LENB(B2)*2-LEN(B2)&gt;1500,"넘음","")</code></td>
+            <td>행특은 <code>900</code>, 독서(과목별)는 <code>750</code>, 봉사활동 실적은 <code>150</code>으로 숫자를 바꾸세요.</td>
+          </tr>
+          <tr>
+            <td><strong>남은 바이트 확인</strong></td>
+            <td><code>=1500-(LENB(B2)*2-LEN(B2))</code></td>
+            <td>결과가 음수면 표시된 숫자만큼 문장을 줄여야 입력됩니다.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <strong>보안 및 반 전체 작업 안내:</strong> <a href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-seteuk-0102">나이스 바이트 계산기</a>는 단일 문장 계산, 학급 세특 누적 보드, 반 전체 <code>xlsx</code>·<code>csv</code> 일괄 검사를 브라우저 안에서만 처리합니다(서버 전송 0%). 여러 반 파일을 동시에 모아 통합 엑셀(.xlsx)로 저장하거나 제한 없이 누적 저장하는 1회 결제 이용권의 최신 조건과 요금은 <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-seteuk-0102">공식 이용권 페이지</a>에서 확인하세요.
+      </div>
+
+      <h2>3. 마감 전 1분 점검 3단계</h2>
+      <ol>
+        <li><strong>영역 선택 및 엑셀 업로드:</strong> <a href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-seteuk-0102">나이스 바이트 계산기</a>에서 교과 세특·행특·창체 영역을 선택한 뒤 문장 또는 반 전체 엑셀 파일을 올려 초과 행을 선별합니다.</li>
+        <li><strong>숨은 공백·줄바꿈 정리:</strong> 한글 문서나 메모장에서 붙여 넣을 때 따라오는 연속 공백과 빈 줄부터 지우면 의미 손실 없이 바이트를 확보할 수 있습니다.</li>
+        <li><strong>기재요령 금지어 교차 점검:</strong> 분량을 맞춘 뒤 <a href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-seteuk-0102">생기부 금지어 검사기</a>로 제한 표현과 기재요령 쪽수를 마지막으로 확인합니다.</li>
+      </ol>
+
+      <h2>관련 가이드 및 도구 모음</h2>
+      <ul>
+        <li><a href="guide-neis-prohibited-words-byte-table-2027.html">생기부 금지어 2026 기재요령 기준표와 세특·행특 바이트 점검법 (2027)</a></li>
+        <li><a href="guide-neis-check-hwp-submit-2027.html">2027 생기부 금지어 점검·HWP PDF 변환 제출 전 체크리스트</a></li>
+        <li><a href="guide-neis-season-pass-checklist.html">생기부 마감 1시간 전 바이트 초과 실전 체크리스트</a></li>
+        <li><a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-seteuk-0102"><strong>바로도구 연속 작업 이용권 안내 보기</strong></a></li>
+      </ul>
+    </main>
+    <footer>© 2027 The Quokka Company · <a href="./">All apps</a></footer>
+  </div>
+</body>
+</html>
