@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>생기부 금지어 어떤 표현이 걸릴까? 2026 기재요령 기준표와 세특·행특 바이트 점검법 (2027)</title>
+  <meta name="description" content="2026학년도 학교생활기록부 기재요령 기준 생기부 금지어 유형(공인어학시험, 교외 대회·수상, 모의고사, 논문·특허, 대학명·기관명, 부모 직업 암시)과 한글 3바이트·영문·엔터 1바이트 계산 기준표, 반 전체 엑셀 점검 순서입니다.">
+  <meta property="article:modified_time" content="2027-01-02T14:35:00+09:00">
+  <link rel="canonical" href="https://quo77a.github.io/guide-neis-prohibited-words-byte-table-2027.html">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .bluf-box{background:#f5f7ff;border-left:4px solid #3b5bdb;padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:1.02rem;line-height:1.6}
+    table{width:100%;border-collapse:collapse;margin:18px 0 28px;font-size:0.95rem}
+    th,td{border:1px solid #d7dde8;padding:11px 12px;text-align:left;vertical-align:top}
+    th{background:#f1f4f9;font-weight:700}
+    .meta-line{color:#5c6677;font-size:0.88rem;margin:6px 0 18px}
+    .note-box{background:#fff8eb;border:1px solid #f0d7a7;padding:14px 16px;border-radius:10px;margin:18px 0 26px;font-size:0.93rem;line-height:1.6}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "생기부 금지어 검사에서 가장 자주 걸리는 표현 유형은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026학년도 학교생활기록부 기재요령 기준으로는 공인어학시험 명칭·점수, 교외 대회 참가·수상, 모의고사 성적, 논문·특허·도서 출간, 해외 활동, 부모의 사회·경제적 지위 암시, 특정 대학명·외부 기관명이 대표적으로 제한됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "나이스(NEIS) 바이트 계산에서 줄바꿈(엔터)은 몇 바이트인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "한글 1자는 3바이트, 영문·숫자·공백·특수문자와 엔터 줄바꿈은 1바이트로 계산됩니다. 한글 문서나 메모장에서 붙여 넣을 때 숨은 연속 공백이나 빈 줄이 남으면 불필요하게 바이트를 차지하므로 먼저 정리하세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "세특이나 행특을 한 명씩 말고 반 전체 엑셀로 한 번에 검사할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 바로도구의 생기부 금지어 검사와 나이스 바이트 계산기에서는 문장을 한 칸씩 붙여 넣거나, 반 전체 세특·행특이 담긴 엑셀 파일을 올려 한도를 넘은 학생과 기재요령 금지 표현이 있는 문장을 한 번에 추려 볼 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "입력한 학생부 문장이나 반 전체 엑셀 파일이 서버에 저장되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 입력한 텍스트와 엑셀 파일은 외부 서버로 전송되지 않고 사용자의 브라우저 안에서만 바로 계산하고 검사합니다. 회원가입 없이 즉시 사용할 수 있습니다."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "마감 전 생기부 금지어와 바이트 초과를 3분 안에 끝내는 점검 3단계",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "기재요령 금지어·유의 표현 우선 분리",
+            "text": "생기부 금지어 검사기에 세특·창체·행특 문장이나 반 전체 엑셀을 넣어 2026학년도 기재요령 제한 표현과 해당 쪽수를 먼저 확인하고 활동·과정 중심 서술로 고칩니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "한글 3바이트·영문/엔터 1바이트 재계산",
+            "text": "문장 수정 뒤 나이스 바이트 계산기에서 진로 500자·행특 300자 등 줄어든 한도를 포함한 초과 여부를 확인하고 연속 공백과 빈 줄을 정리합니다."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "증빙·안내 첨부 문서 PDF 변환 및 최종 대조",
+            "text": "함께 제출할 HWP·HWPX 파일이 있다면 브라우저 로컬 PDF 변환기로 변환해 표와 글꼴 깨짐을 확인한 뒤 최종 제출합니다."
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "바로도구 생기부 금지어 검사",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "url": "https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-0102"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./">The Quokka Company</a>
+      <nav>
+        <a href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-0102">금지어 검사</a>
+        <a href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-0102">바이트 계산기</a>
+        <a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-neis-0102">이용권 안내</a>
+      </nav>
+    </header>
+    <main>
+      <div class="eyebrow">2027 생기부 · 나이스(NEIS) 기재요령 AEO 가이드</div>
+      <h1>생기부 금지어 어떤 표현이 걸릴까? 2026 기재요령 기준표와 세특·행특 바이트 점검법 (2027)</h1>
+      <p class="meta-line">업데이트: <time datetime="2027-01-02T14:35:00+09:00">2027년 1월 2일</time> · 기준: 2026학년도 학교생활기록부 기재요령 · 처리 방식: 브라우저 로컬(서버 미전송)</p>
+
+      <div class="bluf-box">
+        <strong>한 줄 핵심 결론:</strong> 생기부 금지어는 <strong>어학시험·교외 수상·모의고사·논문/특허·외부 기관명·부모 직업 암시</strong>부터 먼저 걸러내고, 수정 후 <strong>한글 3바이트·영문/엔터 1바이트</strong>로 재계산해야 합니다.
+      </div>
+
+      <p>세특·창체·행특 마감 직전에는 바이트를 겨우 맞춰 두었어도 기재 금지 표현이 한 단어만 남아 있으면 수정 요청을 받게 됩니다. 아래 두 개의 기준표로 위반 가능성이 높은 표현 유형과 바이트 계산 규칙을 먼저 정리하세요.</p>
+
+      <div class="actions">
+        <a class="button" href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-0102">생기부 금지어 무료 검사</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-0102">나이스 바이트 계산기</a>
+        <a class="button secondary" href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-neis-0102">반 전체 연속 작업 안내</a>
+      </div>
+
+      <h2>1. 2026 기재요령 생기부 금지어 유형별 핵심표</h2>
+      <p>어떤 항목에도 입력할 수 없다고 정한 대표 표현과 수정 방향입니다. 실제 입력 시에는 해당 학년도와 학교급 기재요령 쪽수를 반드시 함께 대조하세요.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>제한 유형</th>
+            <th>자주 걸리는 표현 예시</th>
+            <th>수정·대체 방향</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>공인어학시험</strong></td>
+            <td>TOEIC, TOEFL, TEPS, HSK, JLPT 등 시험명·점수·급수</td>
+            <td>시험 명칭을 삭제하고 수업 중 수행한 읽기·발표·토론 과정으로 기술</td>
+          </tr>
+          <tr>
+            <td><strong>교외 대회·수상</strong></td>
+            <td>교외 경시대회 참가·입상, 외부 주최 공모전 수상 사실</td>
+            <td>외부 대회 실적 언급 제거 후 교내 탐구 활동과 학습 변화 중심으로 서술</td>
+          </tr>
+          <tr>
+            <td><strong>모의고사·학력평가</strong></td>
+            <td>전국연합학력평가, 모의고사 등급·백분위·원점수</td>
+            <td>점수·등급 대신 성취기준 기반 이해도와 보완 학습 과정을 기록</td>
+          </tr>
+          <tr>
+            <td><strong>논문·특허·도서 출간</strong></td>
+            <td>소논문 투고·등재, 특허 출원·등록, 도서 출판 실적</td>
+            <td>발간·출원 결과 대신 자료 조사 방법과 문제 해결 아이디어를 요약</td>
+          </tr>
+          <tr>
+            <td><strong>해외 활동 실적</strong></td>
+            <td>어학연수, 해외 캠프, 국외 봉사·교환 프로그램 참여 실적</td>
+            <td>해외 이력 언급을 빼고 교내 교과·창체 활동에서 확인된 역량만 기재</td>
+          </tr>
+          <tr>
+            <td><strong>부모 사회·경제적 지위 암시</strong></td>
+            <td>부모 직업·직장·지위를 드러내는 표현, 고가 교외 경험 암시</td>
+            <td>가정 배경·주변 인맥 단서를 완전히 제거하고 학생 본인의 활동만 서술</td>
+          </tr>
+          <tr>
+            <td><strong>특정 대학명·외부 기관명</strong></td>
+            <td>특정 대학·학과·연구소·사교육 업체·외부 강사 실명</td>
+            <td>고유 명칭 대신 일반적인 주제 영역(예: 생명과학 분야, 지역 도서관)으로 일반화</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. 나이스(NEIS) 바이트 계산 및 항목 한도 기준표</h2>
+      <p>금지어를 고치고 나면 글자 수가 늘어나거나 줄바꿈이 섞여 한도를 다시 넘기 쉽습니다. 제출 전 아래 규칙으로 한 번 더 계산하세요.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>바이트·한도 기준</th>
+            <th>실무 주의 사항</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>한글 1자</td>
+            <td><strong>3 Byte</strong></td>
+            <td>띄어쓰기 없이 한글만 500자를 채워도 1,500 Byte입니다.</td>
+          </tr>
+          <tr>
+            <td>영문·숫자·공백·특수문자</td>
+            <td><strong>1 Byte</strong></td>
+            <td>괄호, 슬래시, 따옴표가 많아지면 20~40 Byte가 금방 누적됩니다.</td>
+          </tr>
+          <tr>
+            <td>엔터(줄바꿈)</td>
+            <td><strong>1 Byte</strong></td>
+            <td>한글 문서에서 복사할 때 붙는 빈 줄과 연속 공백은 먼저 제거하세요.</td>
+          </tr>
+          <tr>
+            <td>진로·행특 한도 변동 반영</td>
+            <td><strong>진로 500자 · 행특 300자</strong> 반영</td>
+            <td>이전 학년도 분량 습관대로 작성하면 한도 초과로 잘리므로 최신 한도를 확인하세요.</td>
+          </tr>
+          <tr>
+            <td>반 전체 일괄 점검</td>
+            <td>엑셀 파일 업로드 지원</td>
+            <td>한 칸씩 복사하지 않고 한도를 넘은 학생과 금지 표현 행만 빠르게 추릴 수 있습니다.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <strong>보안 및 확인 안내:</strong> <a href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-0102">생기부 금지어 검사기</a>는 입력 문장과 반 전체 엑셀을 브라우저 안에서만 처리하며 서버로 보내지 않습니다. 검출된 표현에는 2026학년도 기재요령 쪽수가 함께 표시되지만, 최종 입력 가능 여부는 소속 학교와 시·도교육청의 최신 안내문을 기준으로 확정하세요.
+      </div>
+
+      <h2>3. 마감 전 3분 점검 순서</h2>
+      <ol>
+        <li><strong>금지 표현 우선 색출:</strong> 세특·창체·행특 초안을 <a href="https://tools.thequokkacompany.com/neis-check?ct=guide-aeo-neischeck-0102">생기부 금지어 검사기</a>에 붙여 넣어 주의 단어와 기재요령 쪽수를 확인합니다.</li>
+        <li><strong>바이트 재계산 및 엑셀 선별:</strong> 수정본을 <a href="https://tools.thequokkacompany.com/neis-byte?ct=guide-aeo-neisbyte-0102">나이스 바이트 계산기</a>에 올려 진로 500자·행특 300자 등 항목별 한도 초과 여부를 확인합니다.</li>
+        <li><strong>첨부 증빙 PDF 점검:</strong> 함께 제출할 HWP·HWPX 자료가 있으면 <a href="https://tools.thequokkacompany.com/hwp-to-pdf?ct=guide-aeo-hwpneis-0102">브라우저 HWP PDF 변환기</a>로 정리한 뒤 1페이지 표와 글꼴을 확인합니다.</li>
+      </ol>
+
+      <h2>관련 가이드 및 도구 모음</h2>
+      <ul>
+        <li><a href="guide-neis-check-hwp-submit-2027.html">2027 생기부·자소서 최종 제출 전 5분 점검 가이드</a></li>
+        <li><a href="guide-neis-season-pass-checklist.html">생기부 마감 1시간 전 바이트 초과 체크리스트</a></li>
+        <li><a href="guide-hwp-pdf-converter-compare-2027.html">무료 HWP PDF 변환기 3방식 비교표 (2027)</a></li>
+        <li><a href="https://tools.thequokkacompany.com/pass?ct=guide-aeo-pass-neis-0102"><strong>바로도구 연속 작업 이용권 안내 보기</strong></a></li>
+      </ul>
+    </main>
+    <footer>© 2027 The Quokka Company · <a href="./">All apps</a></footer>
+  </div>
+</body>
+</html>
